@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الكلام وأقسامه – شرح الأجرومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400..800&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400..700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap">
+<style>
+body { font-family: 'Noto Sans Arabic', Tahoma, sans-serif; color: #3A4560; }
+section { box-sizing: border-box; padding: 128px; background: #F7F4EC; color: #3A4560; font-family: 'Noto Sans Arabic', Tahoma, sans-serif; line-height: 1.6; }
+section.dark { background: #0E1A40; color: #C9D3EA; }
+section.foot { padding: 128px 128px 160px; }
+section.qd { padding: 248px 128px 160px; }
+section.center { display: flex; flex-direction: column; justify-content: center; }
+h1, h2, h3 { font-family: 'Noto Kufi Arabic', Tahoma, sans-serif; line-height: 1.5; margin: 0; }
+p { margin: 0; }
+
+.eyebrow { font-family: 'Noto Kufi Arabic', Tahoma, sans-serif; font-size: 28px; font-weight: 600; color: #8A6510; margin-bottom: 8px; }
+.dark .eyebrow { color: #E2B84A; }
+.title { font-size: 72px; font-weight: 700; color: #142659; margin-bottom: 24px; }
+.dark .title { color: #FBF7EC; }
+.qd .title { margin-bottom: 16px; }
+.lead { font-size: 36px; color: #3A4560; margin-bottom: 32px; }
+.dark .lead { color: #C9D3EA; }
+.lead-amiri { font-family: 'Amiri', Georgia, serif; font-size: 64px; font-weight: 700; color: #F3D98B; line-height: 1.5; }
+.hl { color: #142659; font-weight: 700; }
+.hg { color: #8A6510; font-weight: 700; }
+
+/* identity */
+.logo { position: absolute; left: 64px; top: 44px; width: 150px; height: 115px; object-fit: cover; border-radius: 18px; box-shadow: 0 8px 24px rgba(14,26,64,0.18); }
+.logo-big { position: absolute; object-fit: cover; border-radius: 40px; box-shadow: 0 30px 80px rgba(0,0,0,0.35); animation: pop 800ms cubic-bezier(0.2,0.7,0.2,1) 200ms both; }
+.px { position: absolute; border-radius: 6px; animation: pop 500ms cubic-bezier(0.2,0.7,0.2,1) both; animation-delay: calc(var(--i) * 90ms); }
+.footer { position: absolute; left: 128px; bottom: 52px; width: 1664px; display: flex; justify-content: space-between; align-items: center; }
+.ft { font-size: 24px; color: #6B7590; }
+.dark .ft { color: #8E9BC0; }
+
+/* motion */
+@keyframes rise { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes pop { from { opacity: 0; transform: scale(0.85); } to { opacity: 1; transform: scale(1); } }
+@keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+.rise { animation: rise 600ms cubic-bezier(0.2,0.7,0.2,1) both; animation-delay: calc(var(--i) * 100ms); }
+.pop { animation: pop 600ms cubic-bezier(0.2,0.7,0.2,1) both; animation-delay: calc(var(--i) * 100ms); }
+.fade { animation: fadein 700ms ease both; animation-delay: calc(var(--i) * 100ms); }
+.fragment { opacity: 0; transform: translateY(28px); transition: opacity 450ms ease, transform 450ms ease; }
+.fragment.visible { opacity: 1; transform: translateY(0); }
+
+/* cover */
+.cover-wrap { width: 1040px; }
+.cover-title { font-family: 'Amiri', Georgia, serif; font-size: 120px; font-weight: 700; color: #F3D98B; line-height: 1.5; }
+.goldline { width: 260px; height: 6px; background: #D9A93A; border-radius: 3px; margin: 8px 0 32px; transform-origin: right center; animation: grow 900ms cubic-bezier(0.2,0.7,0.2,1) 300ms both; }
+
+/* layout */
+.row { display: flex; gap: 32px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
+.grid4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 24px; }
+
+/* cards */
+.card { box-sizing: border-box; background: #FFFDF7; border-radius: 28px; padding: 28px 40px; border-right: 10px solid #D9A93A; box-shadow: 0 10px 32px rgba(20,38,89,0.10); flex: 1; }
+.card.teal { border-right-color: #2E9AA8; }
+.card.brick { border-right-color: #B4532A; }
+.chead { display: flex; align-items: center; gap: 16px; margin-bottom: 4px; }
+.chead h3 { font-size: 36px; font-weight: 700; color: #142659; }
+.ic { width: 40px; height: 40px; color: #8A6510; }
+.ic.teal { color: #1E7783; }
+.ic.brick { color: #B4532A; }
+.eg { font-family: 'Amiri', Georgia, serif; font-size: 44px; color: #142659; line-height: 1.6; }
+.note { font-size: 28px; color: #4A5570; }
+.badge { display: inline-block; font-family: 'Noto Kufi Arabic', Tahoma, sans-serif; font-size: 24px; font-weight: 700; color: #FBF7EC; background: #142659; border-radius: 14px; padding: 2px 16px; }
+
+/* paper (matn) */
+.paper { box-sizing: border-box; background: #FFFDF7; border-radius: 32px; padding: 36px 56px; border-right: 10px solid #D9A93A; box-shadow: 0 12px 40px rgba(20,38,89,0.10); }
+.matn { font-family: 'Amiri', Georgia, serif; font-size: 40px; line-height: 1.9; color: #2A3350; margin-bottom: 8px; }
+
+/* plan steps */
+.step { box-sizing: border-box; background: #FFFDF7; border-radius: 28px; padding: 36px 36px 40px; border-top: 8px solid #D9A93A; box-shadow: 0 10px 32px rgba(20,38,89,0.10); }
+.num { font-family: 'Noto Kufi Arabic', Tahoma, sans-serif; font-size: 72px; font-weight: 800; color: #A87B12; line-height: 1.3; }
+.step h3 { font-size: 36px; font-weight: 700; color: #142659; margin-bottom: 8px; }
+
+/* magic strip: big cards and small pills */
+.qcard { position: absolute; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: #16285E; border: 3px solid #D9A93A; border-radius: 32px; box-shadow: 0 20px 60px rgba(0,0,0,0.30); }
+.qcard p { font-family: 'Amiri', Georgia, serif; font-size: 64px; font-weight: 700; color: #F3D98B; }
+.qpill { position: absolute; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: #E7E2D3; border: 3px solid #E7E2D3; border-radius: 20px; }
+.qpill p { font-family: 'Noto Kufi Arabic', Tahoma, sans-serif; font-size: 28px; font-weight: 600; color: #5A6480; }
+.qpill.on { background: #142659; border-color: #D9A93A; box-shadow: 0 10px 28px rgba(20,38,89,0.25); }
+.qpill.on p { color: #F3D98B; }
+.qcap { position: absolute; font-size: 28px; color: #C9D3EA; text-align: center; }
+
+/* test rows */
+.qrow { display: flex; align-items: center; gap: 24px; background: #FFFDF7; border-radius: 22px; padding: 12px 32px; margin-bottom: 14px; box-shadow: 0 6px 20px rgba(20,38,89,0.08); }
+.ex { flex: 1; font-family: 'Amiri', Georgia, serif; font-size: 36px; color: #142659; }
+.verdict { width: 660px; box-sizing: border-box; border-radius: 16px; padding: 8px 24px; }
+.verdict.yes { background: #DDF1F3; }
+.verdict.no { background: #F6E3DA; }
+.vt { font-size: 28px; font-weight: 600; }
+.verdict.yes .vt { color: #155F69; }
+.verdict.no .vt { color: #8C3A18; }
+
+/* tiles */
+.tile { box-sizing: border-box; background: #FFFDF7; border-radius: 24px; padding: 28px 32px; border-bottom: 6px solid #2E9AA8; box-shadow: 0 10px 28px rgba(20,38,89,0.08); }
+.lab { font-family: 'Noto Kufi Arabic', Tahoma, sans-serif; font-size: 28px; font-weight: 600; color: #1E7783; }
+.big { font-family: 'Amiri', Georgia, serif; font-size: 64px; font-weight: 700; color: #142659; line-height: 1.5; }
+
+/* chips */
+.chip { box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px; background: #FFFDF7; border-radius: 20px; padding: 10px 28px; box-shadow: 0 6px 18px rgba(20,38,89,0.08); border-right: 8px solid #2E9AA8; }
+.chip.gold { border-right-color: #D9A93A; }
+.cl { font-family: 'Noto Kufi Arabic', Tahoma, sans-serif; font-size: 36px; font-weight: 700; color: #142659; }
+.ce { font-family: 'Amiri', Georgia, serif; font-size: 36px; color: #3A4560; }
+.sublab { font-family: 'Noto Kufi Arabic', Tahoma, sans-serif; font-size: 28px; font-weight: 700; color: #8A6510; margin: 8px 0 12px; }
+
+/* pill note */
+.pnote { display: inline-block; align-self: flex-start; background: #142659; color: #F3D98B; border-radius: 20px; padding: 14px 32px; font-size: 28px; font-weight: 600; }
+
+/* harf letters */
+.lcol { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.letter { box-sizing: border-box; width: 230px; height: 230px; border-radius: 115px; display: flex; align-items: center; justify-content: center; background: #FFFDF7; border: 4px solid #C9C2AE; }
+.letter.on { background: #142659; border-color: #D9A93A; }
+.lt { font-family: 'Amiri', Georgia, serif; font-size: 130px; color: #142659; line-height: 1.2; }
+.letter.on .lt { color: #F3D98B; }
+.lcap { font-size: 28px; color: #3A4560; text-align: center; }
+
+/* tatbiq */
+.wcol { display: flex; flex-direction: column; gap: 20px; flex: 1; }
+.word { background: #16285E; border: 2px solid #2B4385; border-radius: 24px; padding: 16px; display: flex; justify-content: center; }
+.wd { font-family: 'Amiri', Georgia, serif; font-size: 64px; font-weight: 700; color: #FBF7EC; }
+.tag { border-radius: 20px; padding: 18px 20px; text-align: center; }
+.tt { font-family: 'Noto Kufi Arabic', Tahoma, sans-serif; font-size: 36px; font-weight: 700; }
+.why { font-size: 24px; color: #DDE4F5; }
+.tag.ism { background: #123C4A; }
+.tag.ism .tt { color: #7FD3DC; }
+.tag.fil { background: #3A2E10; }
+.tag.fil .tt { color: #E2B84A; }
+.tag.harf { background: #24305A; }
+.tag.harf .tt { color: #DDE4F5; }
+
+/* map */
+.mnode { align-self: center; background: #142659; border-radius: 24px; padding: 8px 72px; }
+.mn { font-family: 'Amiri', Georgia, serif; font-size: 64px; font-weight: 700; color: #F3D98B; }
+.mhead { border-radius: 16px; padding: 6px 24px; text-align: center; }
+.mhead.def { background: #EFE2BC; }
+.mhead.aq { background: #D3ECEF; }
+.mh { font-family: 'Noto Kufi Arabic', Tahoma, sans-serif; font-size: 28px; font-weight: 700; color: #142659; }
+.mcard { box-sizing: border-box; background: #FFFDF7; border-radius: 22px; padding: 20px 28px; box-shadow: 0 8px 24px rgba(20,38,89,0.08); }
+.mcard h3 { font-size: 36px; font-weight: 700; color: #142659; }
+.mcard ul { font-size: 28px; color: #3A4560; margin: 0; padding-right: 32px; padding-left: 0; }
+
+/* quiz */
+.qa { background: #FFFDF7; border-radius: 22px; padding: 12px 32px; border-right: 8px solid #142659; margin-bottom: 12px; box-shadow: 0 6px 18px rgba(20,38,89,0.08); }
+.qq { font-size: 36px; font-weight: 600; color: #142659; }
+.qans { font-size: 28px; color: #155F69; font-weight: 600; }
+
+/* dark cards */
+.dcard { box-sizing: border-box; background: #16285E; border-radius: 28px; padding: 28px 40px; border-right: 8px solid #D9A93A; }
+.dcard h3 { font-size: 36px; font-weight: 700; color: #F3D98B; margin-bottom: 8px; }
+.dnote { font-size: 28px; color: #DDE4F5; }
+
+/* lecture 2 additions: credit, nahw tree */
+.credit { display: inline-block; font-family: 'Noto Kufi Arabic', Tahoma, sans-serif; font-size: 28px; font-weight: 700; color: #F3D98B; background: #16285E; border: 2px solid #D9A93A; border-radius: 18px; padding: 8px 28px; }
+.troot { position: absolute; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: #142659; border-radius: 24px; box-shadow: 0 14px 40px rgba(20,38,89,0.25); }
+.trn { font-family: 'Amiri', Georgia, serif; font-size: 52px; font-weight: 700; color: #F3D98B; line-height: 1.5; }
+.branch { position: absolute; box-sizing: border-box; background: #FFFDF7; border-radius: 24px; padding: 20px 24px 24px; border-top: 8px solid #D9A93A; box-shadow: 0 10px 28px rgba(20,38,89,0.10); }
+.branch.b2 { border-top-color: #2E9AA8; }
+.branch.b3 { border-top-color: #142659; }
+.branch.b4 { border-top-color: #B4532A; }
+.bh { font-family: 'Noto Kufi Arabic', Tahoma, sans-serif; font-size: 36px; font-weight: 700; color: #142659; margin-bottom: 12px; }
+.leaves { display: flex; flex-wrap: wrap; gap: 10px; }
+.leaf { font-size: 24px; color: #142659; background: #EEF1F8; border-radius: 12px; padding: 2px 14px; }
+.leaf.here { background: #142659; color: #F3D98B; font-weight: 700; }
+.hnote { font-size: 24px; color: #6B5310; margin-top: 12px; }
+.tline { color: #C9B37A; border-width: 3px; }
+.tl { position: absolute; background: #C9A24A; border-radius: 2px; animation: fadein 600ms ease both; animation-delay: 250ms; }
+.lrow { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: #F3F0E6; border-radius: 14px; padding: 6px 18px; margin-bottom: 10px; }
+.lk { font-family: 'Noto Kufi Arabic', Tahoma, sans-serif; font-size: 28px; font-weight: 700; color: #142659; line-height: 1.4; }
+.le { font-family: 'Amiri', Georgia, serif; font-size: 32px; color: #3A4560; line-height: 1.4; }
+
+html,body{margin:0;height:100%;background:#0b1430;overflow:hidden}
+#stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+#deck{position:relative;width:1920px;height:1080px;transform-origin:center center;flex:none}
+#deck>section{position:absolute;inset:0;width:1920px;height:1080px;display:none;overflow:hidden}
+#deck>section.center.active{display:flex}
+#deck>section.active{display:block}
+#nav{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);display:flex;gap:8px;align-items:center;z-index:10;font-family:'Noto Kufi Arabic',Tahoma,sans-serif}
+#nav button{background:rgba(255,255,255,.92);border:0;border-radius:999px;padding:8px 18px;font:inherit;font-size:15px;color:#142659;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+#nav button:hover{background:#F3D98B}
+#count{color:#fff;background:rgba(20,38,89,.85);border-radius:999px;padding:6px 12px;font-size:14px;min-width:64px;text-align:center;direction:ltr}
+#bar{position:fixed;top:0;right:0;height:4px;background:#D9A93A;z-index:10;transition:width .3s}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div id="stage"><div id="deck">
+<section id="cover" class="dark center" lang="ar" dir="rtl" data-transition="fade">
+<div class="px" style="left:96px;top:236px;width:28px;height:28px;background:#2E9AA8;--i:1"></div>
+<div class="px" style="left:140px;top:196px;width:20px;height:20px;background:#7FD3DC;--i:2"></div>
+<div class="px" style="left:70px;top:290px;width:18px;height:18px;background:#D9A93A;--i:3"></div>
+<div class="px" style="left:176px;top:244px;width:16px;height:16px;background:#2E9AA8;--i:4"></div>
+<div class="px" style="left:118px;top:150px;width:14px;height:14px;background:#D9A93A;--i:5"></div>
+<img class="logo-big" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى" style="left:150px;top:300px;width:520px;height:398px">
+<div class="cover-wrap">
+<p class="eyebrow rise" style="--i:0">أكاديمية حرف ومعنى · شرح متن الأجرومية</p>
+<h1 class="cover-title rise" style="--i:1">الكلامُ وأقسامُه</h1>
+<div class="goldline"></div>
+<p class="lead rise" style="--i:3">المحاضرة الثانية: أبوابُ علمِ النحو، ثم الكلامُ وقيودُه، وأقسامُه الثلاثة، وعلاماتُ كلِّ قسم</p>
+<p class="credit rise" style="--i:4">إعداد: الشيخ حسان البكالي</p>
+</div>
+<div class="footer"><p class="ft">بإشراف أكاديمية حرف ومعنى</p><p class="ft">ننقل المعرفة ونصنع المستقبل</p></div>
+
+</section>
+<section id="plan" class="foot" lang="ar" dir="rtl" data-transition="fade">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<p class="eyebrow rise" style="--i:0">رحلتنا اليوم</p>
+<h2 class="title rise" style="--i:1">خطةُ المحاضرة</h2>
+<div class="grid4" style="margin-top:48px">
+<div class="step rise" style="--i:2"><p class="num">١</p><h3>أبوابُ علمِ النحو</h3><p class="note">خريطةُ العلم كلِّه، وموقعُ درسِنا منها.</p></div>
+<div class="step rise" style="--i:3"><p class="num">٢</p><h3>تعريفُ الكلام</h3><p class="note">ما الكلامُ عند النحاة؟ وما قيودُه الأربعة؟</p></div>
+<div class="step rise" style="--i:4"><p class="num">٣</p><h3>الأقسامُ وعلاماتُها</h3><p class="note">الاسمُ والفعلُ والحرف، وكيف نميّز بينها.</p></div>
+<div class="step rise" style="--i:5"><p class="num">٤</p><h3>تطبيقٌ ومراجعة</h3><p class="note">نختبر الفهمَ بأمثلةٍ وأسئلةٍ سريعة.</p></div>
+</div>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="nahw" class="foot" lang="ar" dir="rtl" data-transition="push">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<p class="eyebrow rise" style="--i:0">مدخلٌ إلى العلم</p>
+<h2 class="title rise" style="--i:1">علمُ النحو: ما هو؟</h2>
+<div class="paper rise" style="--i:2;margin-bottom:32px"><p class="matn"><span class="hl">النحوُ:</span> علمٌ بأصولٍ يُعرَفُ بها أحوالُ أواخرِ الكلمِ إعرابًا وبناءً.</p></div>
+<div class="grid3">
+<div class="card teal pop" style="--i:3"><div class="chead"><span class="badge">موضوعُه</span></div><p class="note">الكلماتُ العربية، من حيث الإعرابُ والبناء.</p></div>
+<div class="card pop" style="--i:4"><div class="chead"><span class="badge">ثمرتُه</span></div><p class="note">صونُ اللسانِ عن الخطأ، والاستعانةُ على فهمِ القرآنِ والسنة.</p></div>
+<div class="card teal pop" style="--i:5"><div class="chead"><span class="badge">واضعُه</span></div><p class="note">أبو الأسودِ الدؤلي، بإشارةٍ من عليِّ بنِ أبي طالبٍ رضي الله عنه.</p></div>
+</div>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · إعداد الشيخ حسان البكالي</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="abwab" class="foot" lang="ar" dir="rtl" data-transition="fade">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<p class="eyebrow rise" style="--i:0">شجرةُ العلم</p>
+<h2 class="title rise" style="--i:1">أبوابُ علمِ النحو كما رتّبها ابنُ آجُرُّوم</h2>
+<div class="troot pop" style="left:780px;top:336px;width:360px;height:100px;--i:2"><p class="trn">علمُ النحو</p></div>
+<div class="tl" style="left:958px;top:436px;width:4px;height:32px"></div>
+<div class="tl" style="left:277px;top:466px;width:1332px;height:4px"></div>
+<div class="tl" style="left:1605px;top:468px;width:4px;height:32px"></div>
+<div class="tl" style="left:1214px;top:468px;width:4px;height:32px"></div>
+<div class="tl" style="left:728px;top:468px;width:4px;height:32px"></div>
+<div class="tl" style="left:277px;top:468px;width:4px;height:32px"></div>
+<div class="branch rise" style="left:1422px;top:500px;width:370px;--i:3"><p class="bh">١. المقدِّمات</p><div class="leaves"><p class="leaf here">الكلامُ وأقسامُه</p><p class="leaf">الإعرابُ وعلاماتُه</p><p class="leaf">المعرَبات</p><p class="leaf">الأفعال</p></div><p class="hnote">المظلَّل: درسُنا اليوم</p></div>
+<div class="branch b2 rise" style="left:1031px;top:500px;width:370px;--i:4"><p class="bh">٢. المرفوعات</p><div class="leaves"><p class="leaf">الفاعل</p><p class="leaf">نائبُ الفاعل</p><p class="leaf">المبتدأُ والخبر</p><p class="leaf">كان وإنَّ وظنَّ</p><p class="leaf">التوابع</p></div></div>
+<div class="branch b3 rise" style="left:450px;top:500px;width:560px;--i:5"><p class="bh">٣. المنصوبات</p><div class="leaves"><p class="leaf">المفعولُ به</p><p class="leaf">المفعولُ المطلق</p><p class="leaf">ظرفُ الزمانِ والمكان</p><p class="leaf">الحال</p><p class="leaf">التمييز</p><p class="leaf">الاستثناء</p><p class="leaf">اسمُ «لا»</p><p class="leaf">المنادى</p><p class="leaf">المفعولُ لأجله</p><p class="leaf">المفعولُ معه</p></div></div>
+<div class="branch b4 rise" style="left:129px;top:500px;width:300px;--i:6"><p class="bh">٤. المخفوضات</p><div class="leaves"><p class="leaf">بالحرف</p><p class="leaf">بالإضافة</p><p class="leaf">بالتبعية</p></div></div>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · إعداد الشيخ حسان البكالي</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="matn" class="foot" lang="ar" dir="rtl" data-transition="push">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<p class="eyebrow rise" style="--i:0">نصُّ المتن</p>
+<h2 class="title rise" style="--i:1">قال ابنُ آجُرُّوم رحمه الله:</h2>
+<div class="paper rise" style="--i:2">
+<p class="matn"><span class="hl">الكلامُ:</span> هو اللفظُ المركَّبُ المفيدُ بالوضعِ. وأقسامُه ثلاثةٌ: <span class="hg">اسمٌ، وفعلٌ، وحرفٌ جاءَ لمعنًى.</span></p>
+<p class="matn"><span class="hl">فالاسمُ يُعرَفُ:</span> بالخفضِ، والتنوينِ، ودخولِ الألفِ واللامِ، وحروفِ الخفضِ، وهي: مِنْ، وإلى، وعَنْ، وعلى، وفي، ورُبَّ، والباءُ، والكافُ، واللامُ، وحروفِ القسمِ، وهي: الواوُ، والباءُ، والتاءُ.</p>
+<p class="matn"><span class="hl">والفعلُ يُعرَفُ:</span> بقدْ، والسينِ، وسوفَ، وتاءِ التأنيثِ الساكنةِ.</p>
+<p class="matn"><span class="hl">والحرفُ:</span> ما لا يصلحُ معه دليلُ الاسمِ، ولا دليلُ الفعلِ.</p>
+</div>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="def" class="dark foot" lang="ar" dir="rtl" data-transition="magic">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<p class="eyebrow rise" style="--i:0">أولًا: التعريف</p>
+<h2 class="title rise" style="--i:1">الكلامُ عند النحاة</h2>
+<p class="lead-amiri rise" style="--i:2">هو اللفظُ المركَّبُ المفيدُ بالوضعِ</p>
+<div id="q1" class="qcard pop" style="left:1412px;top:480px;width:380px;height:220px;--i:3"><p>اللفظ</p></div>
+<div id="q2" class="qcard pop" style="left:984px;top:480px;width:380px;height:220px;--i:4"><p>المركَّب</p></div>
+<div id="q3" class="qcard pop" style="left:556px;top:480px;width:380px;height:220px;--i:5"><p>المفيد</p></div>
+<div id="q4" class="qcard pop" style="left:128px;top:480px;width:380px;height:220px;--i:6"><p>بالوضع</p></div>
+<p class="qcap fade" style="left:1412px;top:724px;width:380px;--i:6">القيد الأول</p>
+<p class="qcap fade" style="left:984px;top:724px;width:380px;--i:7">القيد الثاني</p>
+<p class="qcap fade" style="left:556px;top:724px;width:380px;--i:8">القيد الثالث</p>
+<p class="qcap fade" style="left:128px;top:724px;width:380px;--i:9">القيد الرابع</p>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="lafz" class="qd" lang="ar" dir="rtl" data-transition="magic">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<div id="q1" class="qpill on" style="left:1556px;top:128px;width:236px;height:76px"><p>اللفظ</p></div>
+<div id="q2" class="qpill" style="left:1296px;top:128px;width:236px;height:76px"><p>المركَّب</p></div>
+<div id="q3" class="qpill" style="left:1036px;top:128px;width:236px;height:76px"><p>المفيد</p></div>
+<div id="q4" class="qpill" style="left:776px;top:128px;width:236px;height:76px"><p>بالوضع</p></div>
+<h2 class="title rise" style="--i:1">القيدُ الأول: اللفظ</h2>
+<p class="lead rise" style="--i:2"><span class="hl">اللفظُ</span> هو الصوتُ المشتملُ على بعضِ الحروفِ الهجائية.</p>
+<div class="row">
+<div class="card teal rise" style="--i:3"><div class="chead"><x-icon name="Check" class="ic teal"></x-icon><h3>يدخلُ فيه</h3></div><p class="note">كلُّ ما نطقَ به اللسانُ، مثل قولك:</p><p class="eg">«محمدٌ مجتهدٌ»</p></div>
+<div class="card brick fragment"><div class="chead"><x-icon name="Warning" class="ic brick"></x-icon><h3>يخرجُ به</h3></div><p class="note">ما ليس صوتًا فليس كلامًا عند النحاة:</p><p class="eg">الإشارةُ · الكتابةُ · الرموز</p></div>
+</div>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="murakkab" class="qd" lang="ar" dir="rtl" data-transition="magic">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<div id="q1" class="qpill" style="left:1556px;top:128px;width:236px;height:76px"><p>اللفظ</p></div>
+<div id="q2" class="qpill on" style="left:1296px;top:128px;width:236px;height:76px"><p>المركَّب</p></div>
+<div id="q3" class="qpill" style="left:1036px;top:128px;width:236px;height:76px"><p>المفيد</p></div>
+<div id="q4" class="qpill" style="left:776px;top:128px;width:236px;height:76px"><p>بالوضع</p></div>
+<h2 class="title rise" style="--i:1">القيدُ الثاني: المركَّب</h2>
+<p class="lead rise" style="--i:2"><span class="hl">المركَّبُ</span> ما تركَّبَ من كلمتين فأكثر.</p>
+<div class="row">
+<div class="card teal rise" style="--i:3"><div class="chead"><x-icon name="Check" class="ic teal"></x-icon><h3>مركَّب، فهو كلام</h3></div><p class="eg">«العلمُ نورٌ»</p><p class="note">كلمتان، والمعنى تامّ.</p></div>
+<div class="card brick rise" style="--i:4"><div class="chead"><x-icon name="Warning" class="ic brick"></x-icon><h3>غيرُ مركَّب</h3></div><p class="eg">«محمدٌ» وحدَها</p><p class="note">كلمةٌ واحدة، فهي لفظٌ وليست كلامًا.</p></div>
+</div>
+<p class="pnote fragment" style="margin-top:28px">لطيفة: «قُمْ» كلامٌ مركَّب؛ لأن فيها فاعلًا مستترًا تقديرُه: أنت</p>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="mufid" class="qd" lang="ar" dir="rtl" data-transition="magic">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<div id="q1" class="qpill" style="left:1556px;top:128px;width:236px;height:76px"><p>اللفظ</p></div>
+<div id="q2" class="qpill" style="left:1296px;top:128px;width:236px;height:76px"><p>المركَّب</p></div>
+<div id="q3" class="qpill on" style="left:1036px;top:128px;width:236px;height:76px"><p>المفيد</p></div>
+<div id="q4" class="qpill" style="left:776px;top:128px;width:236px;height:76px"><p>بالوضع</p></div>
+<h2 class="title rise" style="--i:1">القيدُ الثالث: المفيد</h2>
+<p class="lead rise" style="--i:2"><span class="hl">المفيدُ</span> ما أفادَ فائدةً يحسُنُ سكوتُ المتكلِّمِ عليها، فلا ينتظرُ السامعُ شيئًا بعدها.</p>
+<div class="row">
+<div class="card brick rise" style="--i:3"><div class="chead"><x-icon name="Warning" class="ic brick"></x-icon><h3>غيرُ مفيد</h3></div><p class="eg">«إنْ جاءَ زيدٌ…»</p><p class="note">السامعُ ينتظر: ماذا يحدث إن جاء؟</p></div>
+<div class="card teal fragment"><div class="chead"><x-icon name="Check" class="ic teal"></x-icon><h3>مفيد، فهو كلام</h3></div><p class="eg">«إنْ جاءَ زيدٌ فأكرِمْه»</p><p class="note">تمَّ المعنى، فيحسنُ السكوت.</p></div>
+</div>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="wad" class="qd" lang="ar" dir="rtl" data-transition="push">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<div id="q1" class="qpill" style="left:1556px;top:128px;width:236px;height:76px"><p>اللفظ</p></div>
+<div id="q2" class="qpill" style="left:1296px;top:128px;width:236px;height:76px"><p>المركَّب</p></div>
+<div id="q3" class="qpill" style="left:1036px;top:128px;width:236px;height:76px"><p>المفيد</p></div>
+<div id="q4" class="qpill on" style="left:776px;top:128px;width:236px;height:76px"><p>بالوضع</p></div>
+<h2 class="title rise" style="--i:1">القيدُ الرابع: بالوضع، وفيه قولان</h2>
+<div class="troot pop" style="left:790px;top:384px;width:340px;height:84px;--i:2"><p class="trn">بالوضع</p></div>
+<div class="tl" style="left:958px;top:468px;width:4px;height:22px"></div>
+<div class="tl" style="left:530px;top:488px;width:860px;height:4px"></div>
+<div class="tl" style="left:1386px;top:490px;width:4px;height:22px"></div>
+<div class="tl" style="left:530px;top:490px;width:4px;height:22px"></div>
+<div class="branch fragment" style="left:984px;top:512px;width:808px"><p class="bh">القولُ الأول: الوضعُ العربي</p><p class="note" style="margin-bottom:16px">أن يكون الكلامُ بألفاظٍ وضعتْها العربُ لمعانيها.</p><div class="lrow"><p class="lk">فيخرجُ به: كلامُ الأعجميِّ</p><x-icon name="Globe" class="ic teal"></x-icon></div></div>
+<div class="branch b2 fragment" style="left:128px;top:512px;width:808px"><p class="bh">القولُ الثاني: القصد</p><p class="note" style="margin-bottom:16px">أن يقصدَ المتكلِّمُ إفادةَ السامع.</p><div class="lrow"><p class="lk">فيخرجُ به: كلامُ النائمِ والساهي</p><svg width="44" height="44" viewBox="0 0 64 64" aria-label="هلال"><path d="M34 12a22 22 0 1 0 18 34A18 18 0 0 1 34 12Z" fill="#142659"/><path d="M40 8h9l-9 10h9" fill="none" stroke="#2E9AA8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="test1" class="foot" lang="ar" dir="rtl" data-transition="fade">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<p class="eyebrow rise" style="--i:0">اختبرْ فهمَك</p>
+<h2 class="title rise" style="--i:1">هل هذا كلامٌ عند النحاة؟</h2>
+<div class="qrow rise" style="--i:2"><svg width="64" height="64" viewBox="0 0 64 64" aria-label="فقاعة كلام"><path d="M10 10h44a6 6 0 0 1 6 6v22a6 6 0 0 1-6 6H30l-13 11v-11h-7a6 6 0 0 1-6-6V16a6 6 0 0 1 6-6z" fill="#DDF1F3" stroke="#142659" stroke-width="3" stroke-linejoin="round"/><circle cx="20" cy="27" r="3.5" fill="#142659"/><circle cx="32" cy="27" r="3.5" fill="#142659"/><circle cx="44" cy="27" r="3.5" fill="#142659"/></svg><p class="ex">«اللهُ أكبرُ»</p><div class="verdict yes fragment"><p class="vt">كلام: اجتمعتْ فيه القيودُ الأربعة</p></div></div>
+<div class="qrow rise" style="--i:3"><svg width="64" height="64" viewBox="0 0 64 64" aria-label="يد تشير: تعال"><g fill="#F3D9B8" stroke="#142659" stroke-width="2.5" stroke-linejoin="round"><rect x="19" y="12" width="6.5" height="24" rx="3.25"/><rect x="26" y="7" width="6.5" height="29" rx="3.25"/><rect x="33" y="9" width="6.5" height="27" rx="3.25"/><rect x="40" y="14" width="6" height="22" rx="3"/><rect x="7" y="31" width="17" height="7" rx="3.5" transform="rotate(-35 15 34)"/><rect x="18" y="27" width="29" height="28" rx="10"/></g><path d="M52 10q7 8 0 16" fill="none" stroke="#D9A93A" stroke-width="3" stroke-linecap="round"/><path d="M57 5q11 13 0 26" fill="none" stroke="#D9A93A" stroke-width="3" stroke-linecap="round"/></svg><p class="ex">إشارةٌ باليد تعني «تعالَ»</p><div class="verdict no fragment"><p class="vt">ليس كلامًا: لأنه ليس لفظًا</p></div></div>
+<div class="qrow rise" style="--i:4"><svg width="64" height="64" viewBox="0 0 64 64" aria-label="رسم مسجد"><path d="M14 34Q30 8 46 34Z" fill="#2E9AA8" stroke="#142659" stroke-width="2.5" stroke-linejoin="round"/><circle cx="30" cy="13" r="3" fill="#D9A93A"/><rect x="12" y="34" width="36" height="22" fill="#FFFDF7" stroke="#142659" stroke-width="2.5"/><path d="M26 56v-9a4 4 0 0 1 8 0v9Z" fill="#142659"/><rect x="50" y="18" width="7" height="38" fill="#FFFDF7" stroke="#142659" stroke-width="2.5"/><path d="M49 18L53.5 7L58 18Z" fill="#D9A93A" stroke="#142659" stroke-width="2" stroke-linejoin="round"/><path d="M4 57h56" stroke="#142659" stroke-width="2.5" stroke-linecap="round"/></svg><p class="ex">«مسجدٌ»</p><div class="verdict no fragment"><p class="vt">ليس كلامًا: لأنه غيرُ مركَّب</p></div></div>
+<div class="qrow rise" style="--i:5"><svg width="64" height="64" viewBox="0 0 64 64" aria-label="شمس"><g stroke="#C98F12" stroke-width="3.5" stroke-linecap="round"><path d="M32 4v8"/><path d="M32 52v8"/><path d="M4 32h8"/><path d="M52 32h8"/><path d="M12 12l6 6"/><path d="M46 46l6 6"/><path d="M52 12l-6 6"/><path d="M18 46l-6 6"/></g><circle cx="32" cy="32" r="13" fill="#F3C94A" stroke="#C98F12" stroke-width="2.5"/></svg><p class="ex">«إذا جاءَ الصيفُ»</p><div class="verdict no fragment"><p class="vt">ليس كلامًا: لأنه غيرُ مفيد</p></div></div>
+<div class="qrow rise" style="--i:6"><svg width="64" height="64" viewBox="0 0 64 64" aria-label="هلال ونجوم وحروف نوم"><path d="M34 12a22 22 0 1 0 18 34A18 18 0 0 1 34 12Z" fill="#142659"/><path d="M40 8h9l-9 10h9" fill="none" stroke="#2E9AA8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 22h6l-6 7h6" fill="none" stroke="#2E9AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="12" r="2.5" fill="#D9A93A"/><circle cx="56" cy="50" r="2" fill="#D9A93A"/></svg><p class="ex">كلامُ النائمِ في نومه</p><div class="verdict no fragment"><p class="vt">ليس كلامًا: لأنه لم يُقصَد</p></div></div>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="aqsam" class="dark foot" lang="ar" dir="rtl" data-transition="magic">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<p class="eyebrow rise" style="--i:0">ثانيًا: الأقسام</p>
+<h2 class="title rise" style="--i:1">وأقسامُه ثلاثةٌ</h2>
+<p class="lead rise" style="--i:2">كلُّ كلمةٍ في العربية لا تخرجُ عن واحدٍ من هذه الثلاثة.</p>
+<div id="k1" class="qcard pop" style="left:1272px;top:440px;width:520px;height:280px;--i:3"><p>اسم</p></div>
+<div id="k2" class="qcard pop" style="left:700px;top:440px;width:520px;height:280px;--i:4"><p>فعل</p></div>
+<div id="k3" class="qcard pop" style="left:128px;top:440px;width:520px;height:280px;--i:5"><p>حرف جاء لمعنى</p></div>
+<p class="qcap fade" style="left:1272px;top:744px;width:520px;--i:5">معنًى في نفسه، بلا زمن</p>
+<p class="qcap fade" style="left:700px;top:744px;width:520px;--i:6">معنًى في نفسه، مع زمن</p>
+<p class="qcap fade" style="left:128px;top:744px;width:520px;--i:7">معنًى في غيره</p>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="ism" class="qd" lang="ar" dir="rtl" data-transition="magic">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<div id="k1" class="qpill on" style="left:1556px;top:128px;width:236px;height:76px"><p>الاسم</p></div>
+<div id="k2" class="qpill" style="left:1296px;top:128px;width:236px;height:76px"><p>الفعل</p></div>
+<div id="k3" class="qpill" style="left:1036px;top:128px;width:236px;height:76px"><p>الحرف</p></div>
+<h2 class="title rise" style="--i:1">القسمُ الأول: الاسم</h2>
+<p class="lead rise" style="--i:2"><span class="hl">الاسمُ</span> كلمةٌ دلَّتْ على معنًى في نفسِها، ولم تقترنْ بزمن.</p>
+<div class="grid4">
+<div class="tile pop" style="--i:3"><p class="lab">إنسان</p><p class="eg">محمد · فاطمة</p></div>
+<div class="tile pop" style="--i:4"><p class="lab">مكان</p><p class="eg">مكة · المسجد</p></div>
+<div class="tile pop" style="--i:5"><p class="lab">حيوان وجماد</p><p class="eg">أسد · كتاب</p></div>
+<div class="tile pop" style="--i:6"><p class="lab">معنًى يُدرَك بالعقل</p><p class="eg">العلم · الصدق</p></div>
+</div>
+<p class="pnote fragment" style="margin-top:32px">قاعدة سهلة: إذا دلّت الكلمةُ على شيءٍ ولم تُشعِرْك بزمنٍ فهي اسم</p>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="ismalamat" class="qd" lang="ar" dir="rtl" data-transition="magic">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<div id="k1" class="qpill on" style="left:1556px;top:128px;width:236px;height:76px"><p>الاسم</p></div>
+<div id="k2" class="qpill" style="left:1296px;top:128px;width:236px;height:76px"><p>الفعل</p></div>
+<div id="k3" class="qpill" style="left:1036px;top:128px;width:236px;height:76px"><p>الحرف</p></div>
+<h2 class="title rise" style="--i:1">علاماتُ الاسمِ الأربع</h2>
+<div class="troot pop" style="left:790px;top:384px;width:340px;height:84px;--i:2"><p class="trn">الاسم</p></div>
+<div class="tl" style="left:958px;top:468px;width:4px;height:22px"></div>
+<div class="tl" style="left:325px;top:488px;width:1270px;height:4px"></div>
+<div class="tl" style="left:1591px;top:490px;width:4px;height:22px"></div>
+<div class="tl" style="left:1169px;top:490px;width:4px;height:22px"></div>
+<div class="tl" style="left:747px;top:490px;width:4px;height:22px"></div>
+<div class="tl" style="left:325px;top:490px;width:4px;height:22px"></div>
+<div class="branch fragment" style="left:1394px;top:512px;width:398px"><p class="bh">١. الخفض</p><div class="lrow" style="justify-content:center"><p class="le">بسمِ <span class="hg">اللهِ</span></p></div><p class="hnote">«اللهِ» مخفوض، فهو اسم.</p></div>
+<div class="branch b2 fragment" style="left:972px;top:512px;width:398px"><p class="bh">٢. التنوين</p><div class="lrow" style="justify-content:center"><p class="le">كتابٌ · كتابًا · كتابٍ</p></div><p class="hnote">نونٌ ساكنة تُنطَق ولا تُكتَب.</p></div>
+<div class="branch b3 fragment" style="left:550px;top:512px;width:398px"><p class="bh">٣. دخولُ «أل»</p><div class="lrow" style="justify-content:center"><p class="le"><span class="hg">ال</span>رجلُ · <span class="hg">ال</span>كتابُ</p></div><p class="hnote">لا تدخلُ على فعلٍ ولا حرف.</p></div>
+<div class="branch b4 fragment" style="left:128px;top:512px;width:398px"><p class="bh">٤. حروفُ الخفض</p><div class="lrow" style="justify-content:center"><p class="le"><span class="hg">مِنَ</span> المسجدِ</p></div><p class="hnote">ما دخلَ عليه حرفُ الجرِّ فهو اسم.</p></div>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="khafd" class="qd" lang="ar" dir="rtl" data-transition="magic">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<div id="k1" class="qpill on" style="left:1556px;top:128px;width:236px;height:76px"><p>الاسم</p></div>
+<div id="k2" class="qpill" style="left:1296px;top:128px;width:236px;height:76px"><p>الفعل</p></div>
+<div id="k3" class="qpill" style="left:1036px;top:128px;width:236px;height:76px"><p>الحرف</p></div>
+<h2 class="title rise" style="--i:1">حروفُ الخفضِ وحروفُ القسم</h2>
+<p class="sublab rise" style="--i:2">حروفُ الخفض التي ذكرها المصنف</p>
+<div class="grid3">
+<div class="chip pop" style="--i:2"><p class="cl">مِنْ</p><p class="ce">خرجتُ مِنَ البيتِ</p></div>
+<div class="chip pop" style="--i:3"><p class="cl">إلى</p><p class="ce">ذهبتُ إلى المدرسةِ</p></div>
+<div class="chip pop" style="--i:4"><p class="cl">عَنْ</p><p class="ce">ابتعدْ عنِ الكذبِ</p></div>
+<div class="chip pop" style="--i:3"><p class="cl">على</p><p class="ce">جلستُ على الكرسيِّ</p></div>
+<div class="chip pop" style="--i:4"><p class="cl">في</p><p class="ce">الطالبُ في الصفِّ</p></div>
+<div class="chip pop" style="--i:5"><p class="cl">رُبَّ</p><p class="ce">رُبَّ أخٍ لك</p></div>
+<div class="chip pop" style="--i:4"><p class="cl">الباء</p><p class="ce">كتبتُ بالقلمِ</p></div>
+<div class="chip pop" style="--i:5"><p class="cl">الكاف</p><p class="ce">الجنديُّ كالأسدِ</p></div>
+<div class="chip pop" style="--i:6"><p class="cl">اللام</p><p class="ce">الحمدُ للهِ</p></div>
+</div>
+<p class="sublab fragment" data-fragment-index="1" style="margin-top:24px">وحروفُ القسم</p>
+<div class="grid3 fragment" data-fragment-index="1">
+<div class="chip gold"><p class="cl">الواو</p><p class="ce">واللهِ</p></div>
+<div class="chip gold"><p class="cl">الباء</p><p class="ce">باللهِ</p></div>
+<div class="chip gold"><p class="cl">التاء</p><p class="ce">تاللهِ</p></div>
+</div>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="fil" class="qd" lang="ar" dir="rtl" data-transition="magic">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<div id="k1" class="qpill" style="left:1556px;top:128px;width:236px;height:76px"><p>الاسم</p></div>
+<div id="k2" class="qpill on" style="left:1296px;top:128px;width:236px;height:76px"><p>الفعل</p></div>
+<div id="k3" class="qpill" style="left:1036px;top:128px;width:236px;height:76px"><p>الحرف</p></div>
+<h2 class="title rise" style="--i:1">القسمُ الثاني: الفعل</h2>
+<p class="lead rise" style="--i:2"><span class="hl">الفعلُ</span> كلمةٌ دلَّتْ على معنًى في نفسِها، <span class="hg">واقترنتْ بزمن.</span></p>
+<div class="grid3">
+<div class="tile pop" style="--i:3"><p class="lab">الماضي</p><p class="big">كَتَبَ</p><p class="note">حدثٌ وقعَ قبل زمنِ التكلُّم.</p></div>
+<div class="tile pop" style="--i:4"><p class="lab">المضارع</p><p class="big">يَكْتُبُ</p><p class="note">حدثٌ في الحال أو الاستقبال.</p></div>
+<div class="tile pop" style="--i:5"><p class="lab">الأمر</p><p class="big">اُكْتُبْ</p><p class="note">طلبُ الحدثِ في المستقبل.</p></div>
+</div>
+<p class="pnote fragment" style="margin-top:32px">الفرقُ بين الاسمِ والفعل: الزمن. «الكتابة» اسم، و«كَتَبَ» فعل</p>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="filalamat" class="qd" lang="ar" dir="rtl" data-transition="magic">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<div id="k1" class="qpill" style="left:1556px;top:128px;width:236px;height:76px"><p>الاسم</p></div>
+<div id="k2" class="qpill on" style="left:1296px;top:128px;width:236px;height:76px"><p>الفعل</p></div>
+<div id="k3" class="qpill" style="left:1036px;top:128px;width:236px;height:76px"><p>الحرف</p></div>
+<h2 class="title rise" style="--i:1">علاماتُ الفعلِ بأنواعه</h2>
+<div class="troot pop" style="left:790px;top:384px;width:340px;height:84px;--i:2"><p class="trn">الفعل</p></div>
+<div class="tl" style="left:958px;top:468px;width:4px;height:22px"></div>
+<div class="tl" style="left:393px;top:488px;width:1134px;height:4px"></div>
+<div class="tl" style="left:1523px;top:490px;width:4px;height:22px"></div>
+<div class="tl" style="left:958px;top:490px;width:4px;height:22px"></div>
+<div class="tl" style="left:393px;top:490px;width:4px;height:22px"></div>
+<div class="branch fragment" style="left:1259px;top:512px;width:533px"><p class="bh">الماضي</p><div class="lrow"><p class="lk">تاءُ التأنيثِ الساكنة</p><p class="le">كتبَتْ</p></div><div class="lrow"><p class="lk">قَدْ</p><p class="le">قدْ كتبَ</p></div></div>
+<div class="branch b2 fragment" style="left:694px;top:512px;width:533px"><p class="bh">المضارع</p><div class="lrow"><p class="lk">لَمْ</p><p class="le">لمْ يكتبْ</p></div><div class="lrow"><p class="lk">السين</p><p class="le">سيكتبُ</p></div><div class="lrow"><p class="lk">سوف</p><p class="le">سوفَ يكتبُ</p></div><div class="lrow"><p class="lk">قَدْ</p><p class="le">قدْ يجودُ البخيلُ</p></div></div>
+<div class="branch b3 fragment" style="left:129px;top:512px;width:533px"><p class="bh">الأمر</p><div class="lrow"><p class="lk">دلالتُه على الطلب</p><p class="le">اُكْتُبْ</p></div><p class="hnote">ويقبلُ ياءَ المخاطبة: اكتُبي</p></div>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · إعداد الشيخ حسان البكالي</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="harf" class="qd" lang="ar" dir="rtl" data-transition="push">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<div id="k1" class="qpill" style="left:1556px;top:128px;width:236px;height:76px"><p>الاسم</p></div>
+<div id="k2" class="qpill" style="left:1296px;top:128px;width:236px;height:76px"><p>الفعل</p></div>
+<div id="k3" class="qpill on" style="left:1036px;top:128px;width:236px;height:76px"><p>الحرف</p></div>
+<h2 class="title rise" style="--i:1">القسمُ الثالث: الحرف</h2>
+<p class="lead rise" style="--i:2"><span class="hl">الحرفُ</span> ما لا يصلحُ معه دليلُ الاسمِ ولا دليلُ الفعل، مثل: هلْ، في، لمْ.</p>
+<div class="row" style="justify-content:center;gap:96px">
+<div class="lcol pop" style="--i:3"><div class="letter"><p class="lt">ج</p></div><p class="lcap">علامتُها نقطةٌ من تحت</p></div>
+<div class="lcol pop" style="--i:4"><div class="letter"><p class="lt">خ</p></div><p class="lcap">علامتُها نقطةٌ من فوق</p></div>
+<div class="lcol fragment"><div class="letter on"><p class="lt">ح</p></div><p class="lcap"><span class="hg">علامتُها: عدمُ النقطة</span></p></div>
+</div>
+<p class="pnote fragment" style="margin-top:28px">وكذلك الحرف: علامتُه أنه لا يقبلُ علامةً من علامات الاسم ولا الفعل</p>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="tatbiq" class="dark foot" lang="ar" dir="rtl" data-transition="fade">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<p class="eyebrow rise" style="--i:0">ثالثًا: التطبيق</p>
+<h2 class="title rise" style="--i:1">صنِّفْ كلماتِ الجملة</h2>
+<p class="lead rise" style="--i:2">ما نوعُ كلِّ كلمة؟ وما العلامةُ التي دلَّتْ عليه؟</p>
+<div class="row" style="gap:24px">
+<div class="wcol pop" style="--i:3"><div class="word"><p class="wd">قدْ</p></div><div class="tag harf fragment"><p class="tt">حرف</p><p class="why">لا يقبلُ علامةَ اسمٍ ولا فعل</p></div></div>
+<div class="wcol pop" style="--i:4"><div class="word"><p class="wd">نجحَ</p></div><div class="tag fil fragment"><p class="tt">فعل</p><p class="why">دخلتْ عليه «قد»، ويقبلُ التاء: نجحتْ</p></div></div>
+<div class="wcol pop" style="--i:5"><div class="word"><p class="wd">الطالبُ</p></div><div class="tag ism fragment"><p class="tt">اسم</p><p class="why">دخلتْ عليه «أل»</p></div></div>
+<div class="wcol pop" style="--i:6"><div class="word"><p class="wd">في</p></div><div class="tag harf fragment"><p class="tt">حرف</p><p class="why">حرفُ خفضٍ لا يقبلُ العلامات</p></div></div>
+<div class="wcol pop" style="--i:7"><div class="word"><p class="wd">الامتحانِ</p></div><div class="tag ism fragment"><p class="tt">اسم</p><p class="why">مخفوضٌ بحرفِ الخفض، وفيه «أل»</p></div></div>
+</div>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="map" class="foot" lang="ar" dir="rtl" data-transition="push">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<p class="eyebrow rise" style="--i:0">ملخص الباب</p>
+<h2 class="title rise" style="--i:1">خريطةُ الدرس في شريحة واحدة</h2>
+<div style="display:flex;flex-direction:column;gap:20px">
+<div class="mnode pop" style="--i:2"><p class="mn">الكلام</p></div>
+<div class="grid4">
+<div class="mhead def rise" style="--i:3"><p class="mh">تعريفُه: أربعةُ قيود</p></div>
+<div class="mhead aq rise" style="grid-column:2 / 5;--i:3"><p class="mh">أقسامُه: ثلاثة</p></div>
+</div>
+<div class="grid4">
+<div class="mcard rise" style="--i:4"><h3>القيود</h3><ul><li>اللفظ</li><li>المركَّب</li><li>المفيد</li><li>بالوضع</li></ul></div>
+<div class="mcard rise" style="--i:5"><h3>الاسم</h3><ul><li>الخفض</li><li>التنوين</li><li>دخول «أل»</li><li>حروف الخفض</li></ul></div>
+<div class="mcard rise" style="--i:6"><h3>الفعل</h3><ul><li>قدْ</li><li>السين</li><li>سوف</li><li>تاء التأنيث الساكنة</li></ul></div>
+<div class="mcard rise" style="--i:7"><h3>الحرف</h3><ul><li>لا يقبلُ علامةَ الاسم</li><li>ولا علامةَ الفعل</li><li>وعدمُ العلامة علامتُه</li></ul></div>
+</div>
+</div>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="quiz" class="foot" lang="ar" dir="rtl" data-transition="fade">
+<img class="logo" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى">
+<p class="eyebrow rise" style="--i:0">مراجعة سريعة</p>
+<h2 class="title rise" style="--i:1">أجِبْ قبل أن يظهرَ الجواب</h2>
+<div class="qa rise" style="--i:2"><p class="qq">١. ما أقسامُ الكلام؟</p><p class="qans fragment">اسمٌ، وفعلٌ، وحرفٌ جاء لمعنى.</p></div>
+<div class="qa rise" style="--i:3"><p class="qq">٢. لماذا لا تُعدُّ كلمةُ «محمد» وحدَها كلامًا؟</p><p class="qans fragment">لأنها غيرُ مركَّبة.</p></div>
+<div class="qa rise" style="--i:4"><p class="qq">٣. بماذا عرفتَ أن «قامتْ» فعل؟</p><p class="qans fragment">بتاءِ التأنيثِ الساكنة.</p></div>
+<div class="qa rise" style="--i:5"><p class="qq">٤. ما علامةُ الحرف؟</p><p class="qans fragment">أنه لا يقبلُ علامةَ الاسمِ ولا علامةَ الفعل.</p></div>
+<div class="footer"><p class="ft">أكاديمية حرف ومعنى · شرح متن الأجرومية</p><p class="ft">المحاضرة الثانية: الكلام وأقسامه</p></div>
+
+</section>
+<section id="closing" class="dark center" lang="ar" dir="rtl">
+<div class="px" style="left:96px;top:236px;width:28px;height:28px;background:#2E9AA8;--i:1"></div>
+<div class="px" style="left:140px;top:196px;width:20px;height:20px;background:#7FD3DC;--i:2"></div>
+<div class="px" style="left:70px;top:290px;width:18px;height:18px;background:#D9A93A;--i:3"></div>
+<img class="logo-big" src="assets/logo.jpg" alt="شعار أكاديمية حرف ومعنى" style="left:150px;top:300px;width:520px;height:398px">
+<div class="cover-wrap">
+<p class="eyebrow rise" style="--i:0">ختامُ المحاضرة الثانية</p>
+<h2 class="cover-title rise" style="--i:1">جزاكم اللهُ خيرًا</h2>
+<div class="goldline"></div>
+<div class="dcard rise" style="--i:3;margin-bottom:24px"><h3>الواجب</h3><p class="dnote">استخرجْ من سورة الفاتحة ثلاثةَ أسماء، وفعلين، وحرفين، واذكرْ علامةَ كلِّ كلمة.</p></div>
+<div class="dcard rise" style="--i:4"><h3>الدرسُ القادم</h3><p class="dnote">بابُ الإعراب: تعريفُه وأنواعُه الأربعة.</p></div>
+</div>
+<div class="footer"><p class="ft">إعداد: الشيخ حسان البكالي · بإشراف أكاديمية حرف ومعنى</p><p class="ft">ننقل المعرفة ونصنع المستقبل</p></div>
+
+</section>
+
+</div></div>
+<div id="nav"><button id="next" aria-label="التالي">التالي ◀</button><span id="count"></span><button id="prev" aria-label="السابق">▶ السابق</button><button id="fs" aria-label="ملء الشاشة">⛶</button></div>
+<script>
+const S=[...document.querySelectorAll('#deck>section')];let i=0;
+function fit(){const d=document.getElementById('deck');const k=Math.min(innerWidth/1920,innerHeight/1080);d.style.transform='scale('+k+')';}
+function show(n,back){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>{s.classList.toggle('active',j===i);});
+ const fr=S[i].querySelectorAll('.fragment');fr.forEach(f=>f.classList.toggle('visible',!!back));
+ S[i].querySelectorAll('.rise,.pop,.fade,.px,.logo-big').forEach(e=>{e.style.animation='none';e.offsetHeight;e.style.animation='';});
+ document.getElementById('count').textContent=(i+1)+' / '+S.length;document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';
+ history.replaceState(null,'','#'+(i+1));}
+function next(){const h=S[i].querySelector('.fragment:not(.visible)');if(h){h.classList.add('visible');return;}if(i<S.length-1)show(i+1);}
+function prev(){const v=[...S[i].querySelectorAll('.fragment.visible')];if(v.length){v[v.length-1].classList.remove('visible');return;}if(i>0)show(i-1,true);}
+document.getElementById('next').onclick=next;document.getElementById('prev').onclick=prev;
+document.getElementById('fs').onclick=()=>{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();};
+document.getElementById('stage').addEventListener('click',e=>{if(e.target.closest('a,button'))return;next();});
+addEventListener('keydown',e=>{if(['ArrowLeft','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();next();}else if(['ArrowRight','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev();}else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);});
+let tx=null;addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50){dx>0?next():prev();}tx=null;});
+addEventListener('resize',fit);fit();show((parseInt(location.hash.slice(1))||1)-1);
+</script>
+</body>
+</html>
