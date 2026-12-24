@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المحاضرة الرابعة: علامات الإعراب</title>
+<meta name="claude:search" content="محاضرة تفاعلية في النحو عن باب معرفة علامات الإعراب من متن الآجرومية، تُعرض صفحةً صفحة بالأسود والذهبي. يضيء الطالب أربعة عشر فانوسًا لعلامات الرفع والنصب والخفض والجزم، ويجرّب آلة الإعراب، ويكشف الجدول الجامع، ويراجع جدولًا ختاميًا بالعلامات ومواضعها، ويعرب آيات، ثم يختبر نفسه. درس نحو تفاعلي، عرض تقديمي.">
+<meta property="og:title" content="المحاضرة الرابعة: علامات الإعراب">
+<meta property="og:description" content="شرح متن الآجرومية · درس تفاعلي · إعداد: حسان البكالي">
+<style>
+@font-face{font-family:'Amiri';font-weight:400;font-display:swap;src:url(fonts/amiri-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Amiri';font-weight:400;font-display:swap;src:url(fonts/amiri-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Amiri';font-weight:700;font-display:swap;src:url(fonts/amiri-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Amiri';font-weight:700;font-display:swap;src:url(fonts/amiri-arabic-700-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Aref Ruqaa';font-weight:400;font-display:swap;src:url(fonts/aref-ruqaa-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Aref Ruqaa';font-weight:400;font-display:swap;src:url(fonts/aref-ruqaa-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Aref Ruqaa';font-weight:700;font-display:swap;src:url(fonts/aref-ruqaa-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Aref Ruqaa';font-weight:700;font-display:swap;src:url(fonts/aref-ruqaa-arabic-700-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Noto Naskh Arabic';font-weight:400;font-display:swap;src:url(fonts/noto-naskh-arabic-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Noto Naskh Arabic';font-weight:400;font-display:swap;src:url(fonts/noto-naskh-arabic-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:'Noto Naskh Arabic';font-weight:700;font-display:swap;src:url(fonts/noto-naskh-arabic-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Noto Naskh Arabic';font-weight:700;font-display:swap;src:url(fonts/noto-naskh-arabic-arabic-700-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+</style>
+<style>
+/* الفكرة: قاعةٌ مظلمة تُضاء فوانيسها واحدًا بعد واحد، وكل فانوس علامةُ إعراب */
+:root{color-scheme:dark;--bg:#070604;--up:#14100a;--up2:#1f190e;--line:#4a3a17;--gold:#e8bf5a;--hi:#ffe9a8;--txt:#ead9ab;--mute:#b9a26a;--deep:#a97a1f;--bad:#f0927a}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--txt);font:18px/1.85 "Noto Naskh Arabic",Tahoma,serif;overflow:hidden;display:flex;flex-direction:column}
+h1,h2,h3{font-family:"Aref Ruqaa","Noto Naskh Arabic",serif;color:var(--gold);line-height:1.5;margin:0;text-wrap:balance}
+h2{font-size:clamp(40px,5.2vw,70px);line-height:1.4}h3{font-size:33px}p{margin:0}
+button{font:inherit;color:var(--gold);background:var(--up);border:1px solid var(--line);border-radius:12px;min-height:46px;padding:4px 18px;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s}
+button:hover{border-color:var(--gold)}button:active{transform:scale(.97)}
+button:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+button[aria-pressed=true],.main{background:linear-gradient(160deg,#ffe08a,#c8942f);color:#171003;border-color:#ffe08a;font-weight:700}
+mark{background:none;color:var(--hi);text-shadow:0 0 18px #ffc94a}
+.q{font-family:Amiri,serif}.mute{color:var(--mute)}.lead{color:var(--mute);max-width:66ch;font-size:clamp(17px,1.6vw,20px)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+nav{flex:none;display:flex;gap:8px;align-items:center;padding:7px max(1.5vw,10px);background:#0b0906;border-bottom:1px solid var(--line);z-index:5}
+#sec{display:flex;gap:2px;flex:1;overflow-x:auto;scrollbar-width:none}
+#sec button{flex:none;border:0;background:none;font-size:16px;min-height:44px;padding:2px 13px;color:var(--mute)}
+#sec button[aria-current=true]{color:var(--hi);box-shadow:inset 0 -3px var(--gold);border-radius:0}
+nav>button{flex:none;font-size:15px;padding:2px 13px;min-height:44px}
+#dust{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+main{flex:1;position:relative;overflow:hidden;perspective:1800px}
+.pg{position:absolute;inset:0;overflow:hidden auto;display:none;padding:clamp(18px,3vw,44px) max(5vw,16px);background:radial-gradient(90% 80% at 50% 0,#1c1509 0,transparent 70%)}
+.pg.on{display:flex}
+.in{margin:auto;width:100%;max-width:1200px;position:relative}
+.pg.on.t-iris{animation:iris .95s cubic-bezier(.3,.7,.2,1)}
+.pg.on.t-turn{animation:turn .8s cubic-bezier(.2,.7,.2,1);transform-origin:100% 50%}
+.pg.on.t-zoom{animation:zoom .8s cubic-bezier(.2,.7,.2,1)}
+.pg.on.t-fall{animation:fall .8s cubic-bezier(.2,.8,.2,1)}
+.pg.back{animation-duration:.4s!important}
+@keyframes iris{from{clip-path:circle(0 at 50% 45%)}to{clip-path:circle(110% at 50% 45%)}}
+@keyframes turn{from{transform:rotateY(62deg) translateX(-12%);opacity:0}}
+@keyframes zoom{from{transform:scale(.72);opacity:0}}
+@keyframes fall{from{transform:translateY(-60px) rotateX(-22deg);opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+.on .st>*{animation:rise .6s both cubic-bezier(.2,.7,.2,1)}
+.on .st>:nth-child(1){animation-delay:.2s}.on .st>:nth-child(2){animation-delay:.32s}.on .st>:nth-child(3){animation-delay:.44s}.on .st>:nth-child(4){animation-delay:.56s}.on .st>:nth-child(5){animation-delay:.68s}
+/* باب ذو مصراعين */
+#gate{position:absolute;inset:0;z-index:4;pointer-events:none;display:none;perspective:1600px}
+#gate.go{display:block}
+#gate i{position:absolute;top:0;bottom:0;width:50.2%;background-color:#0d0a05;background-size:120px 120px;border:10px solid #2a2010;box-shadow:inset 0 0 0 2px var(--deep),inset 0 0 90px #000}
+#gate i:first-child{right:0;transform-origin:100% 50%;animation:gr 1.35s .12s both cubic-bezier(.6,0,.25,1)}
+#gate i:last-child{left:0;transform-origin:0 50%;animation:gl 1.35s .12s both cubic-bezier(.6,0,.25,1)}
+#gate i::after{content:"";position:absolute;top:50%;width:26px;height:54px;border:4px solid var(--gold);border-radius:20px}
+#gate i:first-child::after{left:14px}#gate i:last-child::after{right:14px}
+@keyframes gr{to{transform:rotateY(100deg)}}@keyframes gl{to{transform:rotateY(-100deg)}}
+@media(max-width:620px){#nt span,#fs{display:none}}
+</style>
+<canvas id="dust" aria-hidden="true"></canvas>
+<nav aria-label="أقسام المحاضرة"><div id="sec"></div><button id="nt" title="ملاحظات المعلّم (N)">ملاحظات <span>المعلّم</span></button><button id="fs" title="ملء الشاشة (F)">ملء <span>الشاشة</span></button></nav>
+
+<main id="deck">
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(18px,4vw,60px);align-items:center}
+.hero h1{font-size:clamp(50px,7.8vw,106px);line-height:1.35;padding-bottom:.2em;background:linear-gradient(100deg,#b9852a 0,#ffe9a8 35%,#d9a843 60%,#fff2c4 80%,#b9852a 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
+@keyframes shine{to{background-position:-220% 0}}
+.hero .lead{font-size:clamp(18px,1.9vw,23px);margin:6px 0 24px}
+.ros{width:min(100%,66vh);margin:auto;aspect-ratio:1;position:relative}
+.ros svg{width:100%;height:100%;overflow:visible}
+.ros g{transform-origin:center;transform-box:view-box}
+.ros .a{animation:sp 90s linear infinite}.ros .b{animation:sp 70s linear infinite reverse}.ros .c{animation:sp 120s linear infinite}
+.ros path,.ros circle{stroke-dasharray:1;animation:drw 2.6s both ease-out}
+@keyframes sp{to{transform:rotate(360deg)}}@keyframes drw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.ros span{position:absolute;width:19%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:700 clamp(17px,2.1vw,27px)/1 "Aref Ruqaa",serif;background:var(--bg);border:2px solid var(--gold);color:var(--hi);transform:translate(50%,-50%);box-shadow:0 0 34px #d99a2255}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.ros{width:min(70vw,36vh);order:-1;margin-bottom:26px}}
+</style>
+<section class="pg t-iris" data-s="البداية" data-n="نرحّب بالطلبة ونذكّر بالمحاضرة الثالثة: الإعراب تغييرُ أواخر الكلم، وأقسامه أربعة. واليوم نجيب عن سؤالها الأخير."><div class="in hero">
+ <div class="st"><p class="mute">شرح متن الآجرومية · المحاضرة ٤ من ١٥</p><h1>علاماتُ الإعراب</h1><p class="lead">بأيّ شيءٍ نعرف أن الكلمة مرفوعةٌ أو منصوبةٌ أو مخفوضةٌ أو مجزومة؟ أربعَ عشرةَ علامةً نضيئها اليوم فانوسًا فانوسًا.</p><p style="font:700 clamp(28px,3vw,42px)/1.6 'Aref Ruqaa',serif;color:var(--hi);margin-bottom:18px">إعداد: حسان البكالي</p><div class="row"><button class="main" data-next>ابدأ المحاضرة</button></div></div>
+ <div class="ros" id="ros" role="img" aria-label="نجمة هندسية ذهبية حولها أقسام الإعراب الأربعة"></div>
+</div></section>
+
+<style>
+.ask{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:26px 0 20px}
+.ask button{min-height:250px;padding:18px 12px;border-radius:120px 120px 16px 16px;display:flex;flex-direction:column;justify-content:center;gap:10px;align-items:center}
+.ask .q{font-size:clamp(26px,2.9vw,38px);line-height:1.7;color:var(--txt)}
+.ask small{font-size:16px;color:var(--mute);line-height:1.7;min-height:3.4em}
+.ask button.op{background:var(--up2);border-color:var(--gold);box-shadow:0 0 50px #d99a2230}
+.ask .op small{color:var(--hi)}
+.say{font-size:clamp(18px,1.8vw,22px);min-height:2em;color:var(--hi)}
+@media(max-width:860px){.ask{grid-template-columns:repeat(2,minmax(0,1fr))}.ask button{min-height:200px}}
+</style>
+<section class="pg t-turn" data-n="اطرح السؤال واترك الطلبة يجيبون قبل كشف كل بوابة. المقصود أن يصلوا بأنفسهم إلى أن للرفع أكثر من علامة."><div class="in">
+ <h2>هل الرفعُ دائمًا بالضمة؟</h2><p class="lead">بهذا السؤال ختمنا المحاضرة الماضية. كلُّ كلمةٍ ملوّنة هنا مرفوعة، فانظر إلى آخرها، ثم اضغط لتعرف علامتها.</p>
+ <div class="ask" id="ask"></div><p class="say" id="askS" aria-live="polite"></p>
+</div></section>
+
+<style>
+.hall{display:grid;grid-template-columns:4fr 5fr 3fr 2fr;gap:14px;border-top:5px solid var(--deep);margin-top:14px}
+.cl{text-align:center;padding:0 2px}
+.cl h3{padding-bottom:14px;font-size:clamp(28px,2.9vw,40px);padding-top:4px}
+.lm{display:flex;justify-content:center;align-items:flex-start}
+.lp{flex:1 1 0;max-width:104px;background:none;border:0;padding:0;min-height:0;display:flex;flex-direction:column;align-items:center;border-radius:8px;transform-origin:50% 0;animation:sway 5s ease-in-out infinite alternate}
+.lp:nth-child(2n){animation-duration:6.3s;animation-delay:-2s}.lp:nth-child(3n){animation-duration:7s;animation-delay:-4s}
+@keyframes sway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+.lp::before{content:"";width:2px;height:var(--h);background:linear-gradient(var(--deep),var(--gold))}
+.lb{position:relative;width:100%;aspect-ratio:100/162;--f:#17120a;--k:#8b6a26;color:#8f7434;transition:color .5s}
+.lb svg{width:100%;height:100%;overflow:visible;display:block}
+.lb::before{content:"";position:absolute;inset:-22% -45%;background:radial-gradient(closest-side,#ffc64a88,transparent);opacity:0;transition:opacity .6s}
+.lb b{position:absolute;inset:32% 0 24%;display:grid;place-items:center;font:700 clamp(19px,2.3vw,31px)/1 Amiri,serif}
+.lit .lb{--f:#ffcf5c;--k:#ffe08a;color:#1a1204}.lit .lb::before{opacity:1}
+.lp em{font-style:normal;font-size:14px;line-height:1.5;color:var(--mute);margin-top:4px;min-height:3em}.lit em{color:var(--hi)}
+.info{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;background:var(--up);border:1px solid var(--line);border-radius:16px;padding:12px 20px}
+.info p{flex:1 1 320px;min-height:3.6em}
+@media(max-width:860px){.hall{grid-template-columns:5fr 4fr;row-gap:20px}.cl:nth-child(1){order:2}.cl:nth-child(2){order:1}.cl:nth-child(3){order:3}.cl:nth-child(4){order:4}}
+@media(max-width:560px){.hall{grid-template-columns:minmax(0,1fr)}.cl{order:0!important}.lp{max-width:62px!important}.info{position:sticky;bottom:0;z-index:2}.info p{min-height:0}}
+</style>
+<section class="pg t-fall" data-s="خريطة العلامات" data-n="العدد يساعد على الحفظ: ٤ + ٥ + ٣ + ٢ = ١٤. منها أربعُ علاماتٍ أصول، وعشرٌ نائبة عنها."><div class="in">
+ <h2>أربعةَ عشرَ فانوسًا</h2><p class="lead">الفانوس الكبير هو العلامة الأصلية، وما بجانبه ينوب عنه. اضغط على أيّ فانوس.</p>
+ <div class="hall" id="hall"></div>
+ <div class="info"><p id="mapI" aria-live="polite"></p><div class="row"><button id="lA">الأصول الأربع</button><button id="lF">النائبات العشر</button><button id="lX">أطفئ الكل</button></div></div>
+</div></section>
+
+<!--CH-->
+
+<style>
+.mc{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:22px;margin-top:16px}
+#mT{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;align-content:center}#mT button{min-height:62px;font-size:17px;line-height:1.5;padding:2px 10px}
+.scr{border:2px solid var(--gold);outline:1px solid var(--line);outline-offset:7px;border-radius:22px;background:radial-gradient(closest-side,#2a2010,#0d0a05);display:grid;place-items:center;text-align:center;padding:18px;min-height:clamp(180px,32vh,300px);margin:7px}
+.scr .q{font-size:clamp(38px,6.6vw,88px);line-height:1.75;animation:zoom .5s both}
+.scr .no{font:700 clamp(26px,3.4vw,42px)/1.7 "Aref Ruqaa",serif;color:var(--bad);animation:shk .45s}
+@keyframes shk{25%{transform:translateX(14px)}50%{transform:translateX(-12px)}75%{transform:translateX(7px)}}
+#mC{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 7px}
+#mC button{font:700 clamp(20px,2.2vw,28px)/1.6 "Aref Ruqaa",serif;min-height:60px;padding:2px 4px}
+#mR{margin:0 7px;font-size:clamp(18px,1.8vw,22px);min-height:3.7em}#mR b{color:var(--hi)}
+@media(max-width:820px){.mc{grid-template-columns:minmax(0,1fr)}#mT button{font-size:15.5px;min-height:44px}}
+</style>
+<section class="pg t-zoom" data-s="آلة الإعراب" data-n="اطلب من طالبٍ أن يختار نوع الكلمة، ومن آخر أن يتوقّع العلامة قبل الضغط على الحالة. جرّبوا الجزم مع اسم، والخفض مع فعل، لتثبيت قاعدة المحاضرة الثالثة."><div class="in">
+ <h2>آلةُ الإعراب</h2><p class="lead">اختر نوع الكلمة، ثم غيّر حالتها، وراقب آخرها كيف يتبدّل.</p>
+ <div class="mc"><div id="mT" role="group" aria-label="نوع الكلمة"></div><div><div class="scr" id="mS" aria-live="polite"></div><div id="mC" role="group" aria-label="الحالة"></div><p id="mR"></p></div></div>
+</div></section>
+
+<style>
+.tb{width:100%;border-collapse:separate;border-spacing:6px;margin-top:10px;table-layout:fixed}
+.tb th{font:700 clamp(17px,2vw,26px)/1.5 "Aref Ruqaa",serif;color:var(--gold);padding:2px}
+.tb tbody th{font:600 clamp(14px,1.5vw,18px)/1.5 "Noto Naskh Arabic",serif;text-align:start;color:var(--txt)}
+.tb col:first-child{width:27%}
+.tb td{padding:0}.tb td button{width:100%;min-height:44px;padding:0 3px;font-size:clamp(13px,1.45vw,18px);line-height:1.4;border-radius:9px;color:#6e5822}
+.tb td button.op{background:var(--up2);color:var(--txt);border-color:var(--deep);animation:flp .5s}
+.tb td button.op.og{background:linear-gradient(160deg,#ffe08a,#c8942f);color:#171003;font-weight:700}
+.tb .x{text-align:center;color:#5d4b20}
+@keyframes flp{from{transform:rotateX(90deg)}}
+.th{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:end;justify-content:space-between}
+@media(max-width:560px){.tb{border-spacing:3px}}
+@media(min-width:900px) and (max-height:900px){.tb{border-spacing:4px;margin-top:2px}.tb td button{min-height:32px}.tb tbody th{padding:0}}
+</style>
+<section class="pg t-turn" data-s="الجدول الجامع" data-n="اجعلها مسابقة بين فريقين: يذكر الفريق العلامة ثم تُكشف الخانة. لاحظوا أن الخانات الداكنة هي مواضع النيابة، وهي التي تحتاج إلى حفظ."><div class="in">
+ <div class="th"><div><h2>الجدولُ الجامع</h2><p class="lead">قل العلامة أولًا، ثم اضغط الخانة لتكشفها. الذهبيُّ أصل، والداكن نائب.</p></div><div class="row"><button id="tA">اكشف الكل</button><button id="tH">أخفِ الكل</button></div></div>
+ <table class="tb"><colgroup><col><col><col><col><col></colgroup><thead><tr><th><span class="mute">النوع</span></th><th>الرفع</th><th>النصب</th><th>الخفض</th><th>الجزم</th></tr></thead><tbody id="tB"></tbody></table>
+</div></section>
+
+<style>
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;margin:18px 0;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.vs>div{padding:clamp(16px,2.4vw,32px);text-align:center;background:var(--up)}
+.vs>div:last-child{background:var(--up2)}
+.vs .q{font-size:clamp(32px,5vw,66px);line-height:1.75}
+.vs .c{font-size:clamp(16px,1.6vw,20px);color:var(--mute)}
+.vs .d{margin-top:10px;font-size:clamp(17px,1.7vw,21px);opacity:0;transform:translateY(14px);transition:.5s}
+.vs.op .d{opacity:1;transform:none}
+</style>
+<section class="pg t-iris" data-s="فروق دقيقة" data-n="اعرض الزوج، واسأل: ما الفرق؟ ثم اكشف. هذه أكثر مواضع الخلط عند المبتدئين."><div class="in">
+ <h2>انتبه إلى الفرق</h2><p class="lead">كلمتان متشابهتان، لكنّ علامتيهما أو ضبطهما مختلف. ما الفرق؟</p>
+ <div class="row" id="vT" style="margin-top:14px" role="group" aria-label="الفروق"></div><div class="vs" id="vB" aria-live="polite"></div><div class="row"><button class="main" id="vO">اكشف الفرق</button></div>
+</div></section>
+
+<style>
+.aya{font-size:clamp(28px,4.6vw,60px);line-height:2.1;text-align:center;margin:14px 0}
+.aya button{font:inherit;line-height:1.95;padding:0 .18em;border:0;border-bottom:3px dotted var(--deep);border-radius:8px;background:none;color:var(--gold);min-height:0}
+.aya button[aria-pressed=true]{background:linear-gradient(160deg,#ffe08a,#c8942f);color:#171003;border-bottom-color:transparent;font-weight:400}
+.sl{display:grid;grid-template-columns:.8fr .8fr 1fr 1.4fr;gap:10px}
+.sl div{background:var(--up);border:1px solid var(--line);border-radius:14px;padding:10px 16px;animation:rise .45s both}
+.sl div:nth-child(2){animation-delay:.12s}.sl div:nth-child(3){animation-delay:.24s}.sl div:nth-child(4){animation-delay:.36s}
+.sl small{display:block;color:var(--mute);font-size:14.5px}.sl b{font-size:clamp(18px,1.8vw,22px);color:var(--hi);font-weight:600;line-height:1.6;display:block}
+@media(max-width:760px){.sl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="pg t-fall" data-s="تطبيق على الآيات" data-n="درّب الطلبة على صيغة الجواب الكاملة بهذا الترتيب: الموقع، ثم الحالة، ثم العلامة، ثم السبب."><div class="in">
+ <h2>أعرِب من كتاب الله</h2><p class="lead">اضغط على الكلمة لترى إعرابها في أربع خطوات: موقعها، فحالتها، فعلامتها، فالسبب.</p>
+ <div class="row" id="aT" style="margin-top:14px" role="group" aria-label="الآيات"></div><div class="aya q" id="aB"></div><div class="sl" id="aS" aria-live="polite"></div>
+</div></section>
+
+<style>
+.qz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:28px;align-items:center;margin-top:10px}
+.qz h3{font:600 clamp(20px,2.2vw,28px)/1.7 "Noto Naskh Arabic",serif;color:var(--txt)}
+.qz .q{font-size:clamp(28px,3.8vw,48px);line-height:1.9}
+.op4{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:10px 0}
+.op4 button{min-height:58px;font-size:19px}.op4 button:disabled{cursor:default}
+.op4 .r{background:linear-gradient(160deg,#ffe08a,#c8942f);color:#171003;font-weight:700}.op4 .w{border-color:var(--bad);color:var(--bad)}
+.why{min-height:3.8em}
+.wall{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.wall .lb{pointer-events:none}.wall .lit .lb{animation:zoom .6s}
+.big{font:700 clamp(44px,6vw,80px)/1.5 "Aref Ruqaa",serif;color:var(--hi)}
+@media(max-width:760px){.qz{grid-template-columns:minmax(0,1fr)}.wall{grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;order:-1}}
+</style>
+<section class="pg t-zoom" data-s="اختبر نفسك" data-n="عشرة أسئلة. يمكن عرضها على الجميع برفع الأيدي، أو تركها لكل طالبٍ على جهازه."><div class="in">
+ <h2>أضئ القاعة</h2><p class="lead">كلُّ جوابٍ صحيح يضيء فانوسًا. هل تضيئها كلها؟</p>
+ <div class="qz"><div id="qB" aria-live="polite"></div><div class="wall" id="qW" aria-hidden="true"></div></div>
+</div></section>
+
+<style>
+.ft{width:100%;border-collapse:collapse;margin-top:8px;font-size:clamp(16px,1.45vw,20px);line-height:1.5}
+.ft td,.ft th{padding:4px 14px;border:1px solid var(--line);text-align:start}
+.ft thead th{background:linear-gradient(160deg,#ffe08a,#c8942f);color:#171003;font:700 24px/1.75 "Aref Ruqaa",serif}
+.ft tbody{border-bottom:3px solid var(--gold)}
+.ft .k{font:700 clamp(28px,2.9vw,40px)/1.4 "Aref Ruqaa",serif;color:var(--hi);text-align:center;background:var(--up2);width:10%}
+.ft .s{font-weight:700;color:var(--gold);white-space:nowrap;width:14%}.ft .o{background:#3a2a0c}.ft .o .s{color:var(--hi)}
+.ft .s small{font-weight:400;font-size:14px;color:var(--mute)}
+.ft .q{font-size:1.18em;color:var(--txt)}
+@media(min-width:900px) and (max-height:900px){.ft{font-size:16.5px;line-height:1.35}.ft td,.ft thead th{padding-block:1px}.ft .q{font-size:1.1em}}
+@media(max-width:700px){.ft,.ft tbody,.ft tr,.ft td,.ft .k{display:block;width:auto}.ft thead{display:none}.ft td{border:0;padding:3px 14px}.ft tr{border:1px solid var(--line);padding:6px 0}.ft .k{border:0;margin-top:-6px}.ft tbody{margin-bottom:18px}}
+</style>
+<section class="pg t-turn" data-s="الجدول الختامي" data-n="راجع الجدول مع الطلبة قسمًا قسمًا: اقرأ العلامة، واطلب منهم مواضعها ومثالًا جديدًا من عندهم. ويحسن أن ينقلوه في دفاترهم."><div class="in">
+ <div class="th"><h2>الجدولُ الختامي</h2><p class="lead">كلُّ علامةٍ وأمامها مواضعُها ومثالُها.</p></div>
+ <table class="ft" id="ft"><thead><tr><th scope="col">القسم</th><th scope="col">العلامة</th><th scope="col">مواضعها</th><th scope="col">المثال</th></tr></thead></table>
+</div></section>
+
+<style>
+.fin{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:20px 0}
+.fin>div{border:1px solid var(--line);border-radius:130px 130px 14px 14px;padding:26px 12px 14px;text-align:center;background:linear-gradient(#1f190e,#0d0a05)}
+.fin strong{font:700 clamp(50px,6vw,78px)/1.3 "Aref Ruqaa",serif;color:var(--hi);display:block}
+.fin p{font-size:17px}
+.end{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}.end>div{background:var(--up);border:1px solid var(--line);border-radius:16px;padding:16px 24px}
+.end ol{margin:4px 0 0;padding-inline-start:24px;list-style:arabic-indic}
+@media(max-width:820px){.fin{grid-template-columns:repeat(2,minmax(0,1fr))}.end{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pg t-iris" data-s="الخلاصة" data-n="جواب الواجب الثاني: «المسلمون» مرفوع بالواو، و«أخيهم» مخفوض بالياء، و«الصدقاتِ» منصوب بالكسرة، و«يبخلوا» مجزوم بحذف النون."><div class="in">
+ <h2>خلاصةُ المحاضرة</h2>
+ <div class="fin st"><div><h3>الرفع</h3><strong>٤</strong><p>الضمة، والواو، والألف، والنون</p></div><div><h3>النصب</h3><strong>٥</strong><p>الفتحة، والألف، والكسرة، والياء، وحذف النون</p></div><div><h3>الخفض</h3><strong>٣</strong><p>الكسرة، والياء، والفتحة</p></div><div><h3>الجزم</h3><strong>٢</strong><p>السكون، والحذف</p></div></div>
+ <div class="end"><div><h3>الواجب</h3><ol><li>احفظ نصّ «باب معرفة علامات الإعراب».</li><li>استخرج المعربات وبيّن علاماتها: <span class="q" style="font-size:23px;color:var(--hi)">أحسنَ المسلمونَ إلى أخيهم، وأخرجوا الصدقاتِ، ولم يبخلوا.</span></li></ol></div><div><h3>المحاضرة القادمة</h3><p>فصل المعربات: قسمٌ يُعرب بالحركات، وقسمٌ يُعرب بالحروف.</p></div></div>
+</div></section>
+<div id="gate" aria-hidden="true"><i></i><i></i></div>
+</main>
+
+<style>
+#note{position:fixed;inset-inline:max(3vw,12px);bottom:74px;z-index:6;background:#1f190e;border:1px solid var(--gold);border-radius:14px;padding:12px 20px;font-size:17px;box-shadow:0 14px 50px #000;display:none}#note.on{display:block;animation:rise .3s}
+.bar{flex:none;display:flex;align-items:center;gap:14px;padding:8px max(1.5vw,10px);background:#0b0906;border-top:1px solid var(--line);z-index:5}
+.bar button:disabled{opacity:.3}
+.pr{flex:1;display:flex;gap:5px;align-items:center;justify-content:center}
+.pr i{flex:1;max-width:40px;height:5px;border-radius:4px;background:#33290f;transition:background .4s}.pr i.d{background:var(--gold)}
+#ct{font-size:15px;color:var(--mute);flex:none}
+.vh{position:absolute;width:0;height:0}
+</style>
+<div id="note" role="note"></div>
+<div class="bar"><button id="pv">السابق</button><div class="pr" id="pr" aria-hidden="true"></div><span id="ct"></span><button id="nx" class="main">التالي</button></div>
+<svg class="vh" aria-hidden="true"><symbol id="lan" viewBox="0 0 100 162"><g stroke="var(--k)" stroke-width="2.5" stroke-linejoin="round"><circle cx="50" cy="7" r="5.5" fill="none"/><path d="M50 13C41 26 26 29 24 44H76C74 29 59 26 50 13Z" fill="var(--f)" fill-opacity=".55"/><path d="M19 44H81V51H19Z" fill="#a97a1f"/><path d="M23 51H77L89 88 71 125H29L11 88Z" fill="var(--f)"/><path d="M23 51 38 88 29 125M77 51 62 88 71 125M11 88H22M78 88H89" fill="none" stroke-opacity=".55" stroke-width="1.5"/><path d="M27 125H73V132H27Z" fill="#a97a1f"/><path d="M36 132H64L50 157Z" fill="var(--f)" fill-opacity=".55"/></g></symbol></svg>
+
+<style>
+.arch{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(18px,4vw,56px);align-items:center}
+.mih{position:relative;width:min(100%,46vh);aspect-ratio:3/4;margin:auto}
+.mih svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.mih .gl{position:absolute;inset:26% 0 6%;display:grid;place-items:center;text-align:center}
+.mih .gl b{font:700 clamp(52px,14vh,132px)/1.3 "Aref Ruqaa",serif;color:var(--hi);text-shadow:0 0 50px #ffb52e90}
+.mih .gl.g b{font:400 clamp(90px,25vh,230px)/1 Amiri,serif;position:relative;animation:zoom .55s both}
+.gl.cut b{color:var(--deep);text-shadow:none!important}
+.gl.cut b::after{content:"";position:absolute;inset:50% -14% auto;height:6px;border-radius:4px;background:var(--hi);transform:rotate(-32deg);box-shadow:0 0 22px #ffc34a;animation:cut .6s .35s both}
+@keyframes cut{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(-30px)}}
+.mt{font-family:Amiri,serif;font-size:clamp(21px,min(2.2vw,3.3vh),32px);line-height:1.9;border-block:1px solid var(--line);padding:12px 0;margin-top:10px}
+.gate .arch{grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr)}
+.sg{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.sg button{font:700 24px/1.6 "Aref Ruqaa",serif}
+.pl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pl>div{background:var(--up);border:1px solid var(--line);border-radius:16px;padding:12px 18px;animation:rise .5s both}
+.pl>div:nth-child(2){animation-delay:.1s}.pl>div:nth-child(3){animation-delay:.2s}.pl>div:nth-child(4){animation-delay:.3s}
+.pl>div:only-child,.pl>div:nth-child(3):last-child{grid-column:1/-1}
+.pl strong{color:var(--gold);font-weight:700}.pl .q{font-size:clamp(23px,2.3vw,31px);line-height:1.85}.pl small{color:var(--mute);font-size:14.5px}
+.tip{margin-top:12px;color:var(--mute)}
+@media(max-width:820px){.arch,.gate .arch{grid-template-columns:minmax(0,1fr);gap:8px}.mih{width:min(46vw,24vh)}.mih .gl b{font-size:clamp(34px,7vh,64px)}.mih .gl.g b{font-size:clamp(60px,13vh,110px)}}
+@media(max-width:560px){.pl{grid-template-columns:minmax(0,1fr)}.pl>div{grid-column:1/-1}}
+</style>
+<script>
+{
+const $=i=>document.getElementById(i),ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const mk=t=>t.replace(/\[\[(.+?)\]\]/g,'<mark>$1</mark>');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* ───── مادة الدرس ───── */
+const S=[
+{n:'الرفع',m:'لِلرَّفْعِ [[أَرْبَعُ عَلَامَاتٍ]]: الضَّمَّةُ، وَالوَاوُ، وَالأَلِفُ، وَالنُّونُ. فَأَمَّا [[الضَّمَّةُ]] فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي أَرْبَعَةِ مَوَاضِعَ: فِي الِاسْمِ المُفْرَدِ، وَجَمْعِ التَّكْسِيرِ، وَجَمْعِ المُؤَنَّثِ السَّالِمِ، وَالفِعْلِ المُضَارِعِ الَّذِي لَمْ يَتَّصِلْ بِآخِرِهِ شَيْءٌ. وَأَمَّا [[الوَاوُ]] فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي مَوْضِعَيْنِ: فِي جَمْعِ المُذَكَّرِ السَّالِمِ، وَفِي الأَسْمَاءِ الخَمْسَةِ، وَهِيَ: أَبُوكَ، وَأَخُوكَ، وَحَمُوكِ، وَفُوكَ، وَذُو مَالٍ. وَأَمَّا [[الأَلِفُ]] فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي تَثْنِيَةِ الأَسْمَاءِ خَاصَّةً. وَأَمَّا [[النُّونُ]] فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي الفِعْلِ المُضَارِعِ إِذَا اتَّصَلَ بِهِ ضَمِيرُ تَثْنِيَةٍ، أَوْ ضَمِيرُ جَمْعٍ، أَوْ ضَمِيرُ المُؤَنَّثَةِ المُخَاطَبَةِ.',
+ note:'اقرأ المتن قراءةً مضبوطة ثم يقرؤه طالبان. نبّه على أن الضمة هي الأصل وما بعدها نائبٌ عنها.',
+ g:[{n:'الضمة',g:'ـُ',o:1,t:'هي الأصل في الرفع. وقد تكون ظاهرةً كهذه الأمثلة، أو مقدّرةً نحو: جاءَ الفتى والقاضي.',p:[['الاسم المفرد','قَالَ [[اللَّهُ]] هَٰذَا يَوْمُ يَنفَعُ الصَّادِقِينَ صِدْقُهُمْ','المائدة: ١١٩'],['جمع التكسير','قَالَ [[أَصْحَابُ]] مُوسَىٰ','الشعراء: ٦١'],['جمع المؤنث السالم','إِذَا جَاءَكَ [[الْمُؤْمِنَاتُ]]','الممتحنة: ١٢'],['المضارع الذي لم يتصل بآخره شيء','وَاللَّهُ [[يَعْلَمُ]]','البقرة: ٢١٦']]},
+ {n:'الواو',g:'و',t:'الواو هنا حرفٌ ناب عن الضمة، لا ضميرٌ كالواو في «يكتبون».',p:[['جمع المذكر السالم','قَدْ أَفْلَحَ [[الْمُؤْمِنُونَ]]','المؤمنون: ١'],['الأسماء الخمسة','[[وَأَبُونَا]] شَيْخٌ كَبِيرٌ','القصص: ٢٣']]},
+ {n:'الألف',g:'ا',t:'قال المصنّف «خاصّةً»؛ فلا تكون الألف علامة رفعٍ إلا في المثنى.',p:[['المثنى','قَالَ [[رَجُلَانِ]] مِنَ الَّذِينَ يَخَافُونَ','المائدة: ٢٣']]},
+ {n:'النون',g:'ن',t:'تُسمّى هذه الأفعال «الأفعال الخمسة»: يفعلان، تفعلان، يفعلون، تفعلون، تفعلين. ورفعها بثبوت النون.',p:[['ما اتصل به ضمير تثنية','وَالنَّجْمُ وَالشَّجَرُ [[يَسْجُدَانِ]]','الرحمن: ٦'],['ما اتصل به ضمير جمع','الَّذِينَ [[يُؤْمِنُونَ]] بِالْغَيْبِ','البقرة: ٣'],['ما اتصل به ضمير المخاطبة','قَالُوا [[أَتَعْجَبِينَ]] مِنْ أَمْرِ اللَّهِ','هود: ٧٣']]}]},
+{n:'النصب',m:'وَلِلنَّصْبِ [[خَمْسُ عَلَامَاتٍ]]: الفَتْحَةُ، وَالأَلِفُ، وَالكَسْرَةُ، وَاليَاءُ، وَحَذْفُ النُّونِ. فَأَمَّا [[الفَتْحَةُ]] فَتَكُونُ عَلَامَةً لِلنَّصْبِ فِي ثَلَاثَةِ مَوَاضِعَ: فِي الِاسْمِ المُفْرَدِ، وَجَمْعِ التَّكْسِيرِ، وَالفِعْلِ المُضَارِعِ إِذَا دَخَلَ عَلَيْهِ نَاصِبٌ وَلَمْ يَتَّصِلْ بِآخِرِهِ شَيْءٌ. وَأَمَّا [[الأَلِفُ]] فَتَكُونُ عَلَامَةً لِلنَّصْبِ فِي الأَسْمَاءِ الخَمْسَةِ، نَحْوُ: رَأَيْتُ أَبَاكَ وَأَخَاكَ، وَمَا أَشْبَهَ ذَلِكَ. وَأَمَّا [[الكَسْرَةُ]] فَتَكُونُ عَلَامَةً لِلنَّصْبِ فِي جَمْعِ المُؤَنَّثِ السَّالِمِ. وَأَمَّا [[اليَاءُ]] فَتَكُونُ عَلَامَةً لِلنَّصْبِ فِي التَّثْنِيَةِ وَالجَمْعِ. وَأَمَّا [[حَذْفُ النُّونِ]] فَيَكُونُ عَلَامَةً لِلنَّصْبِ فِي الأَفْعَالِ الخَمْسَةِ الَّتِي رَفْعُهَا بِثَبَاتِ النُّونِ.',
+ note:'النصب أكثر الأقسام علامات. قف عند الكسرة خاصة، فهي أغرب ما يمرّ على المبتدئ.',
+ g:[{n:'الفتحة',g:'ـَ',o:1,t:'هي الأصل في النصب.',p:[['الاسم المفرد','اهْدِنَا [[الصِّرَاطَ]] الْمُسْتَقِيمَ','الفاتحة: ٦'],['جمع التكسير','وَتَرَى [[الْجِبَالَ]] تَحْسَبُهَا جَامِدَةً','النمل: ٨٨'],['المضارع إذا دخل عليه ناصب','قَالُوا لَن [[نَّبْرَحَ]] عَلَيْهِ عَاكِفِينَ','طه: ٩١']]},
+ {n:'الألف',g:'ا',t:'انتبه: الألف علامة رفعٍ في المثنى، وعلامة نصبٍ في الأسماء الخمسة.',p:[['الأسماء الخمسة','وَجَاءُوا [[أَبَاهُمْ]] عِشَاءً يَبْكُونَ','يوسف: ١٦']]},
+ {n:'الكسرة',g:'ـِ',t:'السماواتِ منصوبةٌ مع أنها مكسورة، والدليل أن المعطوف عليها «الأرضَ» ظهرت فتحته.',p:[['جمع المؤنث السالم','خَلَقَ اللَّهُ [[السَّمَاوَاتِ]] وَالْأَرْضَ بِالْحَقِّ','العنكبوت: ٤٤']]},
+ {n:'الياء',g:'ي',t:'ما قبل الياء مفتوحٌ في المثنى، مكسورٌ في الجمع.',p:[['المثنى','رَبَّنَا وَاجْعَلْنَا [[مُسْلِمَيْنِ]] لَكَ','البقرة: ١٢٨'],['جمع المذكر السالم','إِنَّ اللَّهَ يُحِبُّ [[الْمُتَّقِينَ]]','التوبة: ٤']]},
+ {n:'حذف النون',g:'ن',c:1,t:'أصلها «تنالون» و«تنفقون»، فلما دخل الناصب حُذفت النون.',p:[['الأفعال الخمسة','لَن [[تَنَالُوا]] الْبِرَّ حَتَّىٰ [[تُنفِقُوا]] مِمَّا تُحِبُّونَ','آل عمران: ٩٢']]}]},
+{n:'الخفض',m:'وَلِلْخَفْضِ [[ثَلَاثُ عَلَامَاتٍ]]: الكَسْرَةُ، وَاليَاءُ، وَالفَتْحَةُ. فَأَمَّا [[الكَسْرَةُ]] فَتَكُونُ عَلَامَةً لِلْخَفْضِ فِي ثَلَاثَةِ مَوَاضِعَ: فِي الِاسْمِ المُفْرَدِ المُنْصَرِفِ، وَجَمْعِ التَّكْسِيرِ المُنْصَرِفِ، وَجَمْعِ المُؤَنَّثِ السَّالِمِ. وَأَمَّا [[اليَاءُ]] فَتَكُونُ عَلَامَةً لِلْخَفْضِ فِي ثَلَاثَةِ مَوَاضِعَ: فِي الأَسْمَاءِ الخَمْسَةِ، وَفِي التَّثْنِيَةِ، وَالجَمْعِ. وَأَمَّا [[الفَتْحَةُ]] فَتَكُونُ عَلَامَةً لِلْخَفْضِ فِي الِاسْمِ الَّذِي لَا يَنْصَرِفُ.',
+ note:'ذكّر بأن الخفض هو الجرّ، وأنه خاصٌّ بالأسماء. الاسم الذي لا ينصرف هو الذي لا يُنوَّن، ونكتفي هنا بالأمثلة.',
+ g:[{n:'الكسرة',g:'ـِ',o:1,t:'هي الأصل في الخفض. و«المنصرف» هو الاسم الذي يقبل التنوين.',p:[['الاسم المفرد المنصرف','تَنزِيلٌ مِّن [[رَّبِّ]] الْعَالَمِينَ','الواقعة: ٨٠'],['جمع التكسير المنصرف','فِي [[بُيُوتٍ]] أَذِنَ اللَّهُ أَن تُرْفَعَ','النور: ٣٦'],['جمع المؤنث السالم','وَقُل [[لِّلْمُؤْمِنَاتِ]] يَغْضُضْنَ مِنْ أَبْصَارِهِنَّ','النور: ٣١']]},
+ {n:'الياء',g:'ي',t:'المثنى وجمع المذكر السالم يستوي نصبهما وخفضهما: كلاهما بالياء.',p:[['الأسماء الخمسة','ارْجِعُوا إِلَىٰ [[أَبِيكُمْ]]','يوسف: ٨١'],['المثنى','قَدْ كَانَ لَكُمْ آيَةٌ فِي [[فِئَتَيْنِ]] الْتَقَتَا','آل عمران: ١٣'],['جمع المذكر السالم','هُدًى [[لِّلْمُتَّقِينَ]]','البقرة: ٢']]},
+ {n:'الفتحة',g:'ـَ',t:'عكسُ جمع المؤنث السالم: هناك نابت الكسرة عن الفتحة، وهنا نابت الفتحة عن الكسرة.',p:[['الاسم الذي لا ينصرف','اذْهَبْ إِلَىٰ [[فِرْعَوْنَ]] إِنَّهُ طَغَىٰ','طه: ٢٤']]}]},
+{n:'الجزم',m:'وَلِلْجَزْمِ [[عَلَامَتَانِ]]: السُّكُونُ، وَالحَذْفُ. فَأَمَّا [[السُّكُونُ]] فَيَكُونُ عَلَامَةً لِلْجَزْمِ فِي الفِعْلِ المُضَارِعِ الصَّحِيحِ الآخِرِ. وَأَمَّا [[الحَذْفُ]] فَيَكُونُ عَلَامَةً لِلْجَزْمِ فِي الفِعْلِ المُضَارِعِ المُعْتَلِّ الآخِرِ، وَفِي الأَفْعَالِ الخَمْسَةِ الَّتِي رَفْعُهَا بِثَبَاتِ النُّونِ.',
+ note:'الحذف علامةٌ واحدة في المتن، وتحتها صورتان: حذف حرف العلة، وحذف النون.',
+ g:[{n:'السكون',g:'ـْ',o:1,t:'هو الأصل في الجزم. والصحيح الآخر: ما ليس آخره ألفًا ولا واوًا ولا ياء.',p:[['المضارع الصحيح الآخر','لَمْ [[يَلِدْ]] وَلَمْ [[يُولَدْ]]','الإخلاص: ٣']]},
+ {n:'الحذف',g:'و',c:1,t:'أصلها: تقفو، تمشي، تهنون. فحُذف حرف العلة من الأولين، وحُذفت النون من الثالث.',p:[['المعتل الآخر بالواو','وَلَا [[تَقْفُ]] مَا لَيْسَ لَكَ بِهِ عِلْمٌ','الإسراء: ٣٦'],['المعتل الآخر بالياء','وَلَا [[تَمْشِ]] فِي الْأَرْضِ مَرَحًا','الإسراء: ٣٧'],['المعتل الآخر بالألف','وَلَمْ [[يَخْشَ]] إِلَّا اللَّهَ','التوبة: ١٨'],['الأفعال الخمسة','وَلَا [[تَهِنُوا]] وَلَا [[تَحْزَنُوا]]','آل عمران: ١٣٩']]}]}];
+const C=['الرفع','النصب','الخفض','الجزم'],OG=['الضمة','الفتحة','الكسرة','السكون'],ADJ=['مرفوع','منصوب','مخفوض','مجزوم'],OF=['رفعه','نصبه','خفضه','جزمه'];
+/* [النوع، السبب، [رفع، نصب، خفض، جزم]] وكل حالة [الجملة، العلامة] */
+const T=[
+['الاسم المفرد','اسمٌ مفرد',[['جاءَ الطال[[بُ]]','الضمة'],['رأيتُ الطال[[بَ]]','الفتحة'],['سلّمتُ على الطال[[بِ]]','الكسرة'],0]],
+['جمع التكسير','جمعُ تكسير',[['جاءَ الرجا[[لُ]]','الضمة'],['رأيتُ الرجا[[لَ]]','الفتحة'],['سلّمتُ على الرجا[[لِ]]','الكسرة'],0]],
+['جمع المؤنث السالم','جمعُ مؤنثٍ سالم',[['جاءتِ الطالبا[[تُ]]','الضمة'],['رأيتُ الطالبا[[تِ]]','الكسرة'],['سلّمتُ على الطالبا[[تِ]]','الكسرة'],0]],
+['الاسم الذي لا ينصرف','اسمٌ لا ينصرف',[['جاءَ أحم[[دُ]]','الضمة'],['رأيتُ أحم[[دَ]]','الفتحة'],['سلّمتُ على أحم[[دَ]]','الفتحة'],0]],
+['المثنى','مثنًّى',[['جاءَ الطالب[[انِ]]','الألف'],['رأيتُ الطالبَ[[يْنِ]]','الياء'],['سلّمتُ على الطالبَ[[يْنِ]]','الياء'],0]],
+['جمع المذكر السالم','جمعُ مذكّرٍ سالم',[['جاءَ المعلّم[[ونَ]]','الواو'],['رأيتُ المعلّمِ[[ينَ]]','الياء'],['سلّمتُ على المعلّمِ[[ينَ]]','الياء'],0]],
+['الأسماء الخمسة','من الأسماء الخمسة',[['جاءَ أبُ[[و]]كَ','الواو'],['رأيتُ أبَ[[ا]]كَ','الألف'],['سلّمتُ على أبِ[[ي]]كَ','الياء'],0]],
+['المضارع الصحيح الآخر','فعلٌ مضارع صحيح الآخر',[['الطالبُ يكت[[بُ]]','الضمة'],['لن يكت[[بَ]]','الفتحة'],0,['لم يكت[[بْ]]','السكون']]],
+['المضارع المعتل الآخر','فعلٌ مضارع معتل الآخر',[['المؤمنُ يدع[[و]]','الضمة المقدّرة'],['لن يدع[[وَ]]','الفتحة'],0,['لم يد[[عُ]]','حذف حرف العلة']]],
+['الأفعال الخمسة','من الأفعال الخمسة',[['الطلابُ يكتبو[[نَ]]','ثبوت النون'],['لن يكتب[[وا]]','حذف النون'],0,['لم يكتب[[وا]]','حذف النون']]]];
+const isO=(c,s)=>s.replace(' المقدّرة','')===OG[c];
+const V=[
+['المثنى والجمع',['مُسْلِمَ[[يْنِ]]','مثنى','ما قبل الياء مفتوح، والنون مكسورة.'],['مُسْلِمِ[[ينَ]]','جمع مذكر سالم','ما قبل الياء مكسور، والنون مفتوحة.']],
+['الطالبات والأبيات',['حفظتُ السورَ والآيا[[تِ]]','جمع مؤنث سالم','مفردها آية، والتاء زائدة على المفرد؛ فتُنصب بالكسرة.'],['حفظتُ القصائدَ والأبيا[[تَ]]','جمع تكسير','مفردها بيت، والتاء أصلية فيه؛ فتُنصب بالفتحة.']],
+['أبوك وأبٌ',['جاءَ أبُ[[و]]كَ','مضافٌ إلى غير ياء المتكلم','تحقّق الشرط، فيُعرب بالحروف: الواو والألف والياء.'],['جاءَ أ[[بٌ]] رحيمٌ','غير مضاف','لم يُضف، فيُعرب بالحركات كالاسم المفرد، ومنه: ﴿وَلَهُ أَخٌ﴾. وكذلك إن أُضيف إلى الياء فحركاته مقدّرة: جاء أبي.']],
+['مواطنَ والمساجدِ',['فِي [[مَوَاطِنَ]] كَثِيرَةٍ','التوبة: ٢٥','اسمٌ لا ينصرف، فخُفض بالفتحة نيابةً عن الكسرة.'],['فِي [[الْمَسَاجِدِ]]','البقرة: ١٨٧','هو أيضًا على وزن ما لا ينصرف، لكن دخلت عليه «أل» فرجع إلى الكسرة، وكذلك إذا أُضيف.']]];
+const A=[
+['المائدة: ١١٩','هَٰذَا [يَوْمُ] [يَنفَعُ] [الصَّادِقِينَ] صِدْقُهُمْ',[['خبر المبتدأ',0,'الضمة','اسمٌ مفرد'],['فعلٌ مضارع',0,'الضمة','لم يتصل بآخره شيء'],['مفعولٌ به مقدّم',1,'الياء','جمعُ مذكّرٍ سالم']]],
+['آل عمران: ٩٢','لَن [تَنَالُوا] [الْبِرَّ] حَتَّىٰ [تُنفِقُوا] مِمَّا [تُحِبُّونَ]',[['فعلٌ مضارع بعد «لن»',1,'حذف النون','من الأفعال الخمسة'],['مفعولٌ به',1,'الفتحة','اسمٌ مفرد'],['فعلٌ مضارع بعد «حتى»',1,'حذف النون','من الأفعال الخمسة'],['فعلٌ مضارع',0,'ثبوت النون','من الأفعال الخمسة، ولم يسبقه ناصبٌ ولا جازم']]],
+['العنكبوت: ٤٤','خَلَقَ [اللَّهُ] [السَّمَاوَاتِ] [وَالْأَرْضَ] [بِالْحَقِّ]',[['فاعل',0,'الضمة','اسمٌ مفرد'],['مفعولٌ به',1,'الكسرة','جمعُ مؤنثٍ سالم'],['معطوفٌ على السماوات',1,'الفتحة','اسمٌ مفرد'],['مخفوضٌ بالباء',2,'الكسرة','اسمٌ مفرد منصرف']]],
+['يوسف: ٨','[لَيُوسُفُ] [وَأَخُوهُ] [أَحَبُّ] إِلَىٰ [أَبِينَا] مِنَّا',[['مبتدأ',0,'الضمة','اسمٌ مفرد'],['معطوفٌ على يوسف',0,'الواو','من الأسماء الخمسة'],['خبر المبتدأ',0,'الضمة','اسمٌ مفرد'],['مخفوضٌ بـ«إلى»',2,'الياء','من الأسماء الخمسة']]],
+['البقرة: ٢٤','فَإِن لَّمْ [تَفْعَلُوا] وَلَن [تَفْعَلُوا]',[['فعلٌ مضارع بعد «لم»',3,'حذف النون','من الأفعال الخمسة'],['فعلٌ مضارع بعد «لن»',1,'حذف النون','من الأفعال الخمسة؛ اللفظ واحد والعامل مختلف']]]];
+const Q=[
+['ما علامة رفع الكلمة الملوّنة؟','جاءَ [[المسلمونَ]]',['الضمة','الواو','النون','الألف'],1,'جمع مذكر سالم، يُرفع بالواو نيابةً عن الضمة.'],
+['ما علامة نصبها؟','أكرمتُ [[المعلّماتِ]]',['الفتحة','الياء','الكسرة','الألف'],2,'جمع مؤنث سالم، يُنصب بالكسرة نيابةً عن الفتحة.'],
+['ما علامة خفضها؟','صلّيتُ خلفَ [[إبراهيمَ]]',['الفتحة','الكسرة','الياء','السكون'],0,'اسمٌ لا ينصرف، يُخفض بالفتحة نيابةً عن الكسرة.'],
+['ما علامة رفعها؟','حضرَ [[الضيفانِ]]',['النون','الكسرة','الضمة','الألف'],3,'مثنى، يُرفع بالألف. أما النون فليست علامة إعرابه.'],
+['ما علامة جزمها؟','لا [[تنسَ]] ذكرَ اللهِ',['السكون','الفتحة','حذف حرف العلة','حذف النون'],2,'أصله «تنسى»، معتل الآخر بالألف، فجُزم بحذفها، وبقيت الفتحة دليلًا عليها.'],
+['أيّ جملةٍ صحيحة؟','رأيتُ …',['أخوكَ','أخيكَ','أخُكَ','أخاكَ'],3,'مفعولٌ به من الأسماء الخمسة، يُنصب بالألف.'],
+['ما علامة رفعها؟','أنتِ [[تجتهدينَ]]',['ثبوت النون','الياء','الضمة','الفتحة'],0,'من الأفعال الخمسة، اتصل بها ضمير المخاطبة، فرفعها بثبوت النون.'],
+['كم علامةً للنصب؟','وَلِلنَّصْبِ …',['ثلاث','أربع','خمس','اثنتان'],2,'الفتحة، والألف، والكسرة، والياء، وحذف النون.'],
+['ما علامة نصبها؟','يا بَنِيَّ، أريدُ أن [[تتعلّموا]]',['الواو','حذف النون','الألف','الفتحة'],1,'أصله «تتعلّمون»، دخلت عليه «أن» فنُصب بحذف النون.'],
+['أيّ هذه الكلمات أصلُ علامته الضمة، ونابت عنها غيرُها؟','كلُّها مرفوعة',['الرجالُ','ذو علمٍ','الطالباتُ','يكتبُ'],1,'«ذو» من الأسماء الخمسة، رُفع بالواو نيابةً عن الضمة.']];
+
+/* ───── الرسوم ───── */
+const poly=(n,k,r,off=0)=>{let d='',i=0;for(let j=0;j<n;j++){const a=(i*360/n+off)*Math.PI/180;d+=(j?'L':'M')+(250+r*Math.sin(a)).toFixed(1)+' '+(250-r*Math.cos(a)).toFixed(1);i+=k}return d+'Z'};
+const P=(d,w=2,o=1,f='none')=>`<path pathLength="1" d="${d}" fill="${f}" stroke="#e8bf5a" stroke-width="${w}" opacity="${o}"/>`,R=(r,w,o)=>`<circle pathLength="1" cx="250" cy="250" r="${r}" fill="none" stroke="#e8bf5a" stroke-width="${w}" opacity="${o}"/>`;
+$('ros').innerHTML=`<svg viewBox="0 0 500 500">${R(246,1.5,.5)}${R(236,4,.9)}<g class="a">${P(poly(16,7,232),1,.45)}${P(poly(16,5,232),1.4,.75)}</g><g class="b">${P(poly(8,2,150),2.5,.8)+P(poly(8,2,150,45),2.5,.8)}${P(poly(8,3,174),3.5,1,'#c8942f18')}</g>${R(104,1.5,.6)}<g class="c">${P(poly(12,5,102),1.5,.85)}</g><circle cx="250" cy="250" r="25" fill="#e8bf5a"/><path d="${poly(8,3,24)}" fill="#070604"/></svg>`+C.map((c,i)=>`<span style="top:${[0,50,100,50][i]}%;right:${[50,0,50,100][i]}%">${c}</span>`).join('');
+const sq=(x,y,r,a)=>[0,1,2,3].map(i=>{const t=(a+i*90)*Math.PI/180;return(i?'L':'M')+(x+r*Math.cos(t)).toFixed(1)+' '+(y+r*Math.sin(t)).toFixed(1)}).join('')+'Z';
+const tile='url("data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120"><g fill="none" stroke="#a97a1f" stroke-width="1.6"><path d="${sq(60,60,46,0)+sq(60,60,46,45)}"/><path d="${sq(60,60,24,0)+sq(60,60,24,45)}" fill="#e8bf5a22"/><path d="M60 14V0M60 106V120M14 60H0M106 60H120M0 27 27 0M93 0 120 27M0 93 27 120M93 120 120 93"/></g></svg>`)+'")';
+document.querySelectorAll('#gate i').forEach(e=>e.style.backgroundImage=tile);
+let mi=0;const mih=(h,c='')=>`${(mi++,'')}<div class="mih"><svg viewBox="0 0 300 400"><defs><radialGradient id="mg${mi}"><stop stop-color="#7a5310"/><stop offset="1" stop-color="#0d0a05"/></radialGradient></defs><path d="M8 396V170C8 92 90 74 150 6 210 74 292 92 292 170V396Z" fill="#14100a" stroke="#a97a1f" stroke-width="2"/><path d="M26 396V176C26 110 98 92 150 34 202 92 274 110 274 176V396Z" fill="url(#mg${mi})" stroke="#e8bf5a" stroke-width="4"/><path d="M42 396V182C42 126 104 110 150 60 196 110 258 126 258 182V396" fill="none" stroke="#e8bf5a" stroke-width="1" opacity=".6"/><path d="M0 396H300" stroke="#e8bf5a" stroke-width="6"/></svg><div class="gl ${c}">${h}</div></div>`;
+const lan=(g,l='')=>`<div class="lb"><svg viewBox="0 0 100 162"><use href="#lan"/></svg><b>${g}</b></div>${l?`<em>${l}</em>`:''}`;
+
+/* ───── أبواب الأقسام الأربعة ───── */
+const Nw=['أربع علامات','خمس علامات','ثلاث علامات','علامتان'];
+$('deck').querySelectorAll('.pg')[2].insertAdjacentHTML('afterend',S.map((s,i)=>`<section class="pg gate" data-s="${s.n}" data-n="${s.note}"><div class="in arch">${mih(`<b>${s.n}</b>`)}<div><h2>${Nw[i]}</h2><p class="mute">قال ابنُ آجُرُّوم رحمه الله:</p><p class="mt">${mk(s.m)}</p></div></div></section><section class="pg t-turn" data-n="اضغط العلامات واحدةً واحدة، واطلب من الطلبة أن يقرؤوا الشاهد ويحدّدوا آخر الكلمة قبل الشرح."><div class="in arch" data-c="${i}"><div class="hold"></div><div><h2>علاماتُ ${s.n}</h2><div class="sg" role="group" aria-label="العلامات"></div><div class="out" aria-live="polite"></div></div></div></section>`).join(''));
+const lit=new Set();
+const sign=(c,j)=>{const b=document.querySelector(`[data-c="${c}"]`),g=S[c].g[j];
+ b.querySelector('.hold').innerHTML=mih(`<b>${g.g}</b>`,'g'+(g.c?' cut':''));
+ b.querySelector('.sg').innerHTML=S[c].g.map((x,k)=>`<button data-j="${k}" aria-pressed="${k===j}">${x.n}</button>`).join('');
+ b.querySelector('.out').innerHTML=`<div class="pl">${g.p.map(p=>`<div><strong>${p[0]}</strong><p class="q">﴿${mk(p[1])}﴾</p><small>${p[2]}</small></div>`).join('')}</div><p class="tip">${g.t}</p>`};
+S.forEach((s,c)=>{sign(c,0);const b=document.querySelector(`[data-c="${c}"]`);b.addEventListener('click',e=>{const k=e.target.closest('[data-j]');if(k){sign(c,+k.dataset.j);b.querySelector(`[data-j="${k.dataset.j}"]`).focus({preventScroll:true})}})});
+
+/* ───── السؤال الافتتاحي ───── */
+const H=[['جاءَ [[الطالبُ]]','بالضمة'],['جاءَ [[الطالبانِ]]','بالألف'],['جاءَ [[المعلّمونَ]]','بالواو'],['الطلابُ [[يكتبونَ]]','بثبوت النون']];
+const ho=new Set();
+$('ask').innerHTML=H.map((h,i)=>`<button data-i="${i}"><span class="q">${mk(h[0])}</span><small>بأيّ شيءٍ رُفع؟</small></button>`).join('');
+$('ask').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;b.classList.add('op');b.lastChild.textContent='مرفوعٌ '+H[i][1];ho.add(i);if(ho.size===4)$('askS').textContent='إذن ليس الرفع بالضمة دائمًا: الضمة هي الأصل، وقد ينوب عنها غيرها. وكذلك النصب والخفض والجزم.'};
+
+/* ───── القاعة ───── */
+$('hall').innerHTML=S.map((s,c)=>`<div class="cl"><div class="lm">${s.g.map((g,j)=>`<button class="lp" data-k="${c}-${j}" aria-label="${g.n}، من علامات ${s.n}" style="--h:${[34,74,48,84,58][j]}px;${j?'':'flex-grow:1.35;max-width:136px'}">${lan(g.c?'✕':g.g,g.n)}</button>`).join('')}</div><h3>${s.n}</h3></div>`).join('');
+const pl=()=>$('hall').querySelectorAll('.lp').forEach(b=>{const on=lit.has(b.dataset.k);b.classList.toggle('lit',on);b.setAttribute('aria-pressed',on);b.style.background='none'});
+const I0='القاعة مظلمة. أضئ الفوانيس لتعرف مواضع كل علامة.';$('mapI').textContent=I0;
+$('hall').onclick=e=>{const b=e.target.closest('.lp');if(!b)return;const[c,j]=b.dataset.k.split('-').map(Number),g=S[c].g[j];lit.add(b.dataset.k);pl();
+ $('mapI').innerHTML=`<b style="color:var(--hi)">${g.n}</b>: علامةٌ لـ${s2(S[c].n)}${g.o?'، وهي الأصل':`، تنوب عن ${OG[c]}`}. تكون في: ${g.p.map(p=>p[0]).join('، ')}.`};
+const s2=n=>'ل'+n.slice(2);
+const seq=(f,t)=>{lit.clear();pl();const k=[];S.forEach((s,c)=>s.g.forEach((g,j)=>f(g)&&k.push(c+'-'+j)));k.forEach((x,i)=>setTimeout(()=>{lit.add(x);pl()},still?0:i*170));$('mapI').textContent=t};
+$('lA').onclick=()=>seq(g=>g.o,'الأصول أربع: الضمة للرفع، والفتحة للنصب، والكسرة للخفض، والسكون للجزم.');
+$('lF').onclick=()=>seq(g=>!g.o,'النائبات عشر: ثلاثٌ عن الضمة، وأربعٌ عن الفتحة، واثنتان عن الكسرة، وواحدةٌ عن السكون هي الحذف.');
+$('lX').onclick=()=>{lit.clear();pl();$('mapI').textContent=I0};pl();
+
+/* ───── آلة الإعراب ───── */
+let mt=2,mc=1;
+const mach=()=>{const t=T[mt],x=t[2][mc],vb=mt>6;
+ $('mT').innerHTML=T.map((r,i)=>`<button id="mt${i}" data-i="${i}" aria-pressed="${i===mt}">${r[0]}</button>`).join('');
+ $('mC').innerHTML=C.map((r,i)=>`<button id="mc${i}" data-i="${i}" aria-pressed="${i===mc}">${r}</button>`).join('');
+ $('mS').innerHTML=x?`<div class="q">${mk(x[0])}</div>`:`<div class="no">${vb?'لا خفضَ في الأفعال':'لا جزمَ في الأسماء'}</div>`;
+ const o=x&&isO(mc,x[1]);
+ $('mR').innerHTML=x?`${ADJ[mc]}، وعلامةُ ${OF[mc]} <b>${x[1]}</b>${o?'، وهي العلامة الأصلية':x[1]==='حذف حرف العلة'||x[1]==='حذف النون'&&mc===3?' نيابةً عن السكون':` نيابةً عن ${OG[mc]}`}؛ لأنه ${t[1]}.`:vb?'الخفض خاصٌّ بالأسماء، كما قال المصنّف: «ولا خفضَ فيها». اختر حالةً أخرى.':'الجزم خاصٌّ بالأفعال، كما قال المصنّف: «ولا جزمَ فيها». اختر حالةً أخرى.'};
+$('mT').onclick=e=>{const b=e.target.closest('button');if(b){mt=+b.dataset.i;mach();$(b.id).focus({preventScroll:true})}};
+$('mC').onclick=e=>{const b=e.target.closest('button');if(b){mc=+b.dataset.i;mach();$(b.id).focus({preventScroll:true})}};mach();
+
+/* ───── الجدول ───── */
+$('tB').innerHTML=T.map((r,i)=>`<tr><th scope="row">${r[0]}</th>${r[2].map((x,c)=>x?`<td><button data-i="${i}" data-c="${c}" aria-label="${r[0]}، ${C[c]}: اكشف العلامة">؟</button></td>`:'<td class="x">لا يدخله</td>').join('')}</tr>`).join('');
+const opn=(b,on=true)=>{const c=+b.dataset.c,s=T[b.dataset.i][2][c][1];b.classList.toggle('op',on);b.classList.toggle('og',on&&isO(c,s));b.textContent=on?s:'؟';if(on)b.removeAttribute('aria-label')};
+$('tB').onclick=e=>{const b=e.target.closest('button');if(b)opn(b,!b.classList.contains('op'))};
+const allT=on=>$('tB').querySelectorAll('button').forEach((b,i)=>setTimeout(()=>opn(b,on),still?0:i*28));
+$('tA').onclick=()=>allT(true);$('tH').onclick=()=>allT(false);
+
+/* ───── الجدول الختامي ───── [العلامة، المواضع، المثال]، والأولى في كل قسم هي الأصل */
+const F=[
+[['الضمة','الاسم المفرد، وجمع التكسير، وجمع المؤنث السالم، والمضارع الذي لم يتصل بآخره شيء','جاءَ [[الطالبُ]] و[[الرجالُ]] و[[الطالباتُ]]، و[[يكتبُ]] زيدٌ'],['الواو','جمع المذكر السالم، والأسماء الخمسة','جاءَ [[المعلّمونَ]] و[[أبوكَ]]'],['الألف','المثنى','جاءَ [[الطالبانِ]]'],['ثبوت النون','الأفعال الخمسة','الطلابُ [[يكتبونَ]]']],
+[['الفتحة','الاسم المفرد، وجمع التكسير، والمضارع إذا دخل عليه ناصب ولم يتصل بآخره شيء','رأيتُ [[الطالبَ]] و[[الرجالَ]]، ولن [[يكتبَ]] زيدٌ'],['الألف','الأسماء الخمسة','رأيتُ [[أباكَ]]'],['الكسرة','جمع المؤنث السالم','رأيتُ [[الطالباتِ]]'],['الياء','المثنى، وجمع المذكر السالم','رأيتُ [[الطالبَيْنِ]] و[[المعلّمِينَ]]'],['حذف النون','الأفعال الخمسة','لن [[يكتبوا]]']],
+[['الكسرة','الاسم المفرد المنصرف، وجمع التكسير المنصرف، وجمع المؤنث السالم','سلّمتُ على [[الطالبِ]] و[[الرجالِ]] و[[الطالباتِ]]'],['الياء','الأسماء الخمسة، والمثنى، وجمع المذكر السالم','سلّمتُ على [[أبيكَ]] و[[الطالبَيْنِ]] و[[المعلّمِينَ]]'],['الفتحة','الاسم الذي لا ينصرف','سلّمتُ على [[أحمدَ]]']],
+[['السكون','المضارع الصحيح الآخر','لم [[يكتبْ]]'],['الحذف','المضارع المعتل الآخر، والأفعال الخمسة','لم [[يدعُ]]، ولم [[يكتبوا]]']]];
+$('ft').insertAdjacentHTML('beforeend',F.map((g,c)=>`<tbody>${g.map((x,j)=>`<tr class="${j?'':'o'}">${j?'':`<th class="k" scope="rowgroup" rowspan="${g.length}">${C[c]}</th>`}<td class="s">${x[0]}${j?'':' <small>(الأصل)</small>'}</td><td>${x[1]}</td><td class="q">${mk(x[2])}</td></tr>`).join('')}</tbody>`).join(''));
+
+/* ───── الفروق ───── */
+const vs=i=>{$('vT').innerHTML=V.map((v,k)=>`<button data-i="${k}" aria-pressed="${k===i}">${v[0]}</button>`).join('');$('vB').classList.remove('op');$('vB').innerHTML=V[i].slice(1).map(x=>`<div><p class="q">${mk(x[0])}</p><p class="c">${x[1]}</p><p class="d">${x[2]}</p></div>`).join('')};
+$('vT').onclick=e=>{const b=e.target.closest('button');if(b)vs(+b.dataset.i)};$('vO').onclick=()=>$('vB').classList.add('op');vs(0);
+
+/* ───── الآيات ───── */
+let ai=0,aw=0;
+const aya=()=>{const a=A[ai];let k=0;$('aT').innerHTML=A.map((x,i)=>`<button data-i="${i}" aria-pressed="${i===ai}">${x[0]}</button>`).join('');
+ $('aB').innerHTML='﴿'+a[1].replace(/\[(.+?)\]/g,(m,w)=>`<button data-w="${k}" aria-pressed="${k++===aw}">${w}</button>`)+'﴾';
+ const r=a[2][aw];$('aS').innerHTML=[['الموقع',r[0]],['الحالة',ADJ[r[1]]],['العلامة',r[2]],['السبب',r[3]]].map(x=>`<div><small>${x[0]}</small><b>${x[1]}</b></div>`).join('')};
+$('aT').onclick=e=>{const b=e.target.closest('button');if(b){ai=+b.dataset.i;aw=0;aya()}};$('aB').onclick=e=>{const b=e.target.closest('button');if(b){aw=+b.dataset.w;aya()}};aya();
+
+/* ───── الاختبار ───── */
+let qi=0,qr=[];
+const wall=()=>$('qW').innerHTML=Q.map((_,i)=>`<div class="${qr[i]?'lit':''}">${lan(ar(i+1))}</div>`).join('');
+const quiz=()=>{wall();if(qi>=Q.length){const n=qr.filter(Boolean).length;$('qB').innerHTML=`<p class="big">${ar(n)} من ${ar(Q.length)}</p><p style="margin-bottom:16px">${n===10?'أضأتَ القاعة كلها، بارك الله فيك.':n>6?'أحسنت. راجع مواضع الفوانيس المطفأة في الجدول الجامع.':'ارجع إلى الجدول الجامع وآلة الإعراب، ثم أعد المحاولة.'}</p><button class="main" id="qA">أعد الاختبار</button>`;$('qA').onclick=()=>{qi=0;qr=[];quiz()};return}
+ const q=Q[qi];$('qB').innerHTML=`<p class="mute">السؤال ${ar(qi+1)}</p><h3>${q[0]}</h3><p class="q">${mk(q[1])}</p><div class="op4">${q[2].map((o,i)=>`<button data-i="${i}">${o}</button>`).join('')}</div><p class="why"></p><button class="main" id="qN" hidden>${qi<Q.length-1?'السؤال التالي':'النتيجة'}</button>`;
+ const bs=[...$('qB').querySelectorAll('.op4 button')];
+ bs.forEach(b=>b.onclick=()=>{const k=+b.dataset.i,ok=k===q[3];qr[qi]=ok;bs.forEach(x=>x.disabled=true);bs[q[3]].classList.add('r');if(!ok)b.classList.add('w');$('qB').querySelector('.why').textContent=(ok?'أصبت. ':'الصواب: '+q[2][q[3]]+'. ')+q[4];wall();$('qN').hidden=false;$('qN').focus({preventScroll:true})});
+ $('qN').onclick=()=>{qi++;quiz()}};quiz();
+
+/* ───── التنقل ───── */
+const pg=[...document.querySelectorAll('.pg')],sc=pg.map((p,i)=>[p.dataset.s,i]).filter(x=>x[0]);let cur=-1;
+$('sec').innerHTML=sc.map(([n,i])=>`<button data-g="${i}">${n}</button>`).join('');$('pr').innerHTML=pg.map(()=>'<i></i>').join('');
+const go=i=>{i=Math.max(0,Math.min(pg.length-1,i));if(i===cur)return;const bk=i<cur;if(cur>=0)pg[cur].classList.remove('on','back');cur=i;const p=pg[i];p.classList.toggle('back',bk);p.classList.add('on');p.scrollTop=0;
+ $('gate').classList.remove('go');if(p.classList.contains('gate')&&!bk&&!still){void $('gate').offsetWidth;$('gate').classList.add('go')}
+ $('pr').querySelectorAll('i').forEach((e,k)=>e.classList.toggle('d',k<=i));$('ct').textContent=ar(i+1)+' / '+ar(pg.length);$('pv').disabled=!i;$('nx').disabled=i===pg.length-1;$('note').textContent=p.dataset.n||'';
+ let a=0;sc.forEach(([,j],k)=>{if(j<=i)a=k});[...$('sec').children].forEach((b,k)=>{b.setAttribute('aria-current',k===a);if(k===a)b.scrollIntoView({block:'nearest',inline:'center'})});
+ try{localStorage.setItem('nahw4',i)}catch(_){}};
+$('gate').addEventListener('animationend',()=>$('gate').classList.remove('go'));
+$('sec').onclick=e=>{const b=e.target.closest('[data-g]');if(b)go(+b.dataset.g)};
+$('nx').onclick=()=>go(cur+1);$('pv').onclick=()=>go(cur-1);document.querySelector('[data-next]').onclick=()=>go(1);
+const note=()=>{const o=$('note').classList.toggle('on');$('nt').setAttribute('aria-pressed',o)};$('nt').onclick=note;
+const full=()=>{const d=document;if(d.fullscreenElement)d.exitFullscreen();else{const r=d.documentElement.requestFullscreen?.();r?.catch(()=>{})}};$('fs').onclick=full;
+addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key;if(k==='ArrowLeft'||k==='PageDown'){e.preventDefault();go(cur+1)}else if(k==='ArrowRight'||k==='PageUp'){e.preventDefault();go(cur-1)}else if(e.code==='KeyF')full();else if(e.code==='KeyN')note()});
+let tx=0,ty=0;$('deck').addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+$('deck').addEventListener('touchend',e=>{const x=e.changedTouches[0].clientX-tx,y=e.changedTouches[0].clientY-ty;if(Math.abs(x)>70&&Math.abs(x)>2*Math.abs(y))go(cur+(x>0?1:-1))},{passive:true});
+let sv=0;try{sv=+localStorage.getItem('nahw4')||0}catch(_){}go(sv);
+
+/* ───── غبار الذهب ───── */
+const cv=$('dust'),cx=cv.getContext('2d');let W,Hh;const fit=()=>{W=cv.width=innerWidth;Hh=cv.height=innerHeight};fit();addEventListener('resize',fit);
+const D=Array.from({length:55},()=>({x:Math.random(),y:Math.random(),r:.5+Math.random()*1.7,v:.00012+Math.random()*.0004,p:Math.random()*7}));
+const tick=t=>{cx.clearRect(0,0,W,Hh);cx.fillStyle='#ffd66e';D.forEach(d=>{d.y-=d.v;if(d.y<0)d.y=1;cx.globalAlpha=.18+.4*Math.abs(Math.sin(t/1400+d.p));cx.beginPath();cx.arc((d.x+Math.sin(t/5000+d.p)*.012)*W,d.y*Hh,d.r,0,7);cx.fill()});if(!still)requestAnimationFrame(tick)};tick(0);
+}
+</script>
+</body>
+</html>
